@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share a Story — Never Forgotten Rwanda</title>
+  <meta name="description" content="Prepare a draft of a loved one's story in your own browser. Nothing is sent or published.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e1014">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="share">
+  <div id="site-header"></div>
+  <noscript><p class="noscript">The story form needs JavaScript. Without it, you can still write the story on paper and send it later — see the Contact page.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="share.eyebrow">Share a Story</p>
+        <h1 data-i18n="share.title">Prepare a loved one's story</h1>
+        <p class="lead" data-i18n="share.lead">Take your time. You can stop at any step and come back later on this same device and browser.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="notice">
+          <p class="notice-title" data-i18n="share.limitTitle">Please read first: this website cannot receive your story.</p>
+          <p data-i18n="share.limit1">This is a static website with no server, no database, and no email system. When you save, your draft stays only in this browser on this device (in what is called localStorage). Nothing is sent to the Byampiriye Foundation and nothing is published.</p>
+          <p data-i18n="share.limit2">Your draft is not encrypted. Anyone who uses this device and browser may be able to read it. On a shared or public computer, download a copy and then delete the draft.</p>
+          <p><span data-i18n="share.limit3">When you are ready, you can write to the foundation using the instructions on the</span> <a href="contact.html" data-i18n="nav.contact">Contact</a> <span data-i18n="share.limit4">page.</span></p>
+        </div>
+
+        <p id="draft-status" class="note" role="status" aria-live="polite"></p>
+
+        <div id="reference-box" class="reference" hidden>
+          <p class="notice-title" data-i18n="share.refTitle">Draft saved in this browser only</p>
+          <p><span data-i18n="share.refLabel">Your draft reference number:</span><br><span class="ref-code" id="ref-code"></span></p>
+          <p data-i18n="share.refNote">Nothing has been sent to the Byampiriye Foundation and nothing has been published. Keep this number with your copy so you can refer to it if you write to the foundation later.</p>
+        </div>
+
+        <div class="wizard">
+          <ol class="steps" id="steps" aria-label="Form steps" data-i18n-attr="aria-label:share.stepsLabel">
+            <li><span class="step-name" data-i18n="share.s1">Basic information</span></li>
+            <li><span class="step-name" data-i18n="share.s2">Biography</span></li>
+            <li><span class="step-name" data-i18n="share.s3">What is known</span></li>
+            <li><span class="step-name" data-i18n="share.s4">Source</span></li>
+            <li><span class="step-name" data-i18n="share.s5">Optional notes</span></li>
+            <li><span class="step-name" data-i18n="share.s6">Privacy and consent</span></li>
+            <li><span class="step-name" data-i18n="share.s7">Review</span></li>
+          </ol>
+
+          <form id="story-form" novalidate>
+            <div id="form-error" class="form-error" role="alert" hidden></div>
+
+            <!-- Step 1 -->
+            <section class="step-panel" data-step="1" aria-labelledby="st1">
+              <p class="step-progress" data-progress></p>
+              <h2 id="st1" tabindex="-1" data-i18n="share.s1">Basic information</h2>
+              <p data-i18n="share.s1Intro">Write what you know. It is fine to leave a field empty if you are not sure.</p>
+              <div class="form-grid">
+                <div class="field full">
+                  <label for="fullName"><span data-i18n="share.fullName">Full name</span> <span class="req" aria-hidden="true">*</span></label>
+                  <input id="fullName" name="fullName" type="text" required autocomplete="off">
+                </div>
+                <div class="field full">
+                  <label for="altNames" data-i18n="share.altNames">Other names or spellings</label>
+                  <p class="hint" id="altNames-hint" data-i18n="share.altNamesHint">Separate several names with commas.</p>
+                  <input id="altNames" name="altNames" type="text" autocomplete="off" aria-describedby="altNames-hint">
+                </div>
+                <div class="field">
+                  <label for="birthYear" data-i18n="share.birthYear">Year of birth (if known)</label>
+                  <input id="birthYear" name="birthYear" type="number" inputmode="numeric" min="1850" max="2100">
+                </div>
+                <div class="field">
+                  <label for="eventKind" data-i18n="share.eventKind">What is known about their fate</label>
+                  <select id="eventKind" name="eventKind">
+                    <option value="unknown" data-i18n="share.eventUnknown">Not known</option>
+                    <option value="died" data-i18n="share.eventDied">They died</option>
+                    <option value="lastSeen" data-i18n="share.eventLastSeen">They were last seen</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="eventYear" data-i18n="share.eventYear">Year of death or last seen (if known)</label>
+                  <input id="eventYear" name="eventYear" type="number" inputmode="numeric" min="1850" max="2100">
+                </div>
+                <div class="field">
+                  <label for="location" data-i18n="share.location">Place (province, district, or town)</label>
+                  <input id="location" name="location" type="text" autocomplete="off">
+                </div>
+                <div class="field full">
+                  <label for="profession" data-i18n="share.profession">Profession or occupation</label>
+                  <input id="profession" name="profession" type="text" autocomplete="off">
+                </div>
+              </div>
+            </section>
+
+            <!-- Step 2 -->
+            <section class="step-panel" data-step="2" aria-labelledby="st2" hidden>
+              <p class="step-progress" data-progress></p>
+              <h2 id="st2" tabindex="-1" data-i18n="share.s2">Biography</h2>
+              <p data-i18n="share.s2Intro">Tell us who they were as a person: their character, their work, the people and things they loved.</p>
+              <div class="stack">
+                <div class="field">
+                  <label for="whoTheyWere"><span data-i18n="share.who">Who they were</span> <span class="req" aria-hidden="true">*</span></label>
+                  <textarea id="whoTheyWere" name="whoTheyWere" required></textarea>
+                </div>
+                <div class="field">
+                  <label for="story" data-i18n="share.story">Their story</label>
+                  <p class="hint" id="story-hint" data-i18n="share.storyHint">You do not need to describe how they died. Please avoid graphic details.</p>
+                  <textarea id="story" name="story" aria-describedby="story-hint"></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Step 3 -->
+            <section class="step-panel" data-step="3" aria-labelledby="st3" hidden>
+              <p class="step-progress" data-progress></p>
+              <h2 id="st3" tabindex="-1" data-i18n="share.s3">What is known</h2>
+              <p data-i18n="share.s3Intro">Please keep these five kinds of information separate. This helps reviewers understand what can be checked and what remains open.</p>
+              <div class="stack">
+                <div class="field">
+                  <label for="knownDocumented" data-i18n="kb.documented">Independently documented facts</label>
+                  <p class="hint" id="h-doc" data-i18n="kb.documentedDesc">Facts supported by a record that does not come from the family, such as a civil, school, church, or court document.</p>
+                  <textarea id="knownDocumented" name="knownDocumented" aria-describedby="h-doc"></textarea>
+                </div>
+                <div class="field">
+                  <label for="knownFamily" data-i18n="kb.family">Family testimony</label>
+                  <p class="hint" id="h-fam" data-i18n="kb.familyDesc">What relatives know or remember.</p>
+                  <textarea id="knownFamily" name="knownFamily" aria-describedby="h-fam"></textarea>
+                </div>
+                <div class="field">
+                  <label for="knownEyewitness" data-i18n="kb.eyewitness">Eyewitness accounts</label>
+                  <p class="hint" id="h-eye" data-i18n="kb.eyewitnessDesc">What a person says they saw directly.</p>
+                  <textarea id="knownEyewitness" name="knownEyewitness" aria-describedby="h-eye"></textarea>
+                </div>
+                <div class="field">
+                  <label for="knownAllegations" data-i18n="kb.allegations">Reported allegations</label>
+                  <p class="hint" id="h-all" data-i18n="share.allegationsHint">Claims that have not been verified. Please do not name any individual as responsible. Describe what is alleged and who reported it.</p>
+                  <textarea id="knownAllegations" name="knownAllegations" aria-describedby="h-all"></textarea>
+                </div>
+                <div class="field">
+                  <label for="knownUnresolved" data-i18n="kb.unresolved">Unresolved questions</label>
+                  <p class="hint" id="h-unr" data-i18n="kb.unresolvedDesc">What is still unknown or disputed.</p>
+                  <textarea id="knownUnresolved" name="knownUnresolved" aria-describedby="h-unr"></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Step 4 -->
+            <section class="step-panel" data-step="4" aria-labelledby="st4" hidden>
+              <p class="step-progress" data-progress></p>
+              <h2 id="st4" tabindex="-1" data-i18n="share.s4">Source</h2>
+              <p data-i18n="share.s4Intro">Describe any document, photograph, or testimony that supports this story. Please do not try to upload anything; this site cannot receive files.</p>
+              <div class="form-grid">
+                <div class="field full">
+                  <label for="sourceType" data-i18n="share.sourceType">Main type of source</label>
+                  <select id="sourceType" name="sourceType">
+                    <option value="none" data-i18n="share.srcNone">No source yet</option>
+                    <option value="document" data-i18n="share.srcDocument">Official document</option>
+                    <option value="photo" data-i18n="share.srcPhoto">Photograph</option>
+                    <option value="family" data-i18n="share.srcFamily">Family testimony</option>
+                    <option value="eyewitness" data-i18n="share.srcEyewitness">Eyewitness account</option>
+                    <option value="publication" data-i18n="share.srcPublication">Published book, article, or report</option>
+                    <option value="other" data-i18n="share.srcOther">Other</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="sourceDescription" data-i18n="share.sourceDescription">Describe the source</label>
+                  <textarea id="sourceDescription" name="sourceDescription"></textarea>
+                </div>
+                <div class="field full">
+                  <label for="sourceHolder" data-i18n="share.sourceHolder">Who keeps the original?</label>
+                  <p class="hint" id="h-holder" data-i18n="share.sourceHolderHint">For example: “my aunt”, “a parish office”. Please do not write addresses or phone numbers.</p>
+                  <input id="sourceHolder" name="sourceHolder" type="text" autocomplete="off" aria-describedby="h-holder">
+                </div>
+              </div>
+            </section>
+
+            <!-- Step 5 -->
+            <section class="step-panel" data-step="5" aria-labelledby="st5" hidden>
+              <p class="step-progress" data-progress></p>
+              <h2 id="st5" tabindex="-1" data-i18n="share.s5">Optional notes</h2>
+              <p data-i18n="share.s5Intro">Anything else a reviewer should know. Please do not enter phone numbers, home addresses, or email addresses here.</p>
+              <div class="stack">
+                <div class="field">
+                  <label for="relationship" data-i18n="share.relationship">Your relationship to them</label>
+                  <input id="relationship" name="relationship" type="text" autocomplete="off">
+                </div>
+                <div class="field">
+                  <label for="notes" data-i18n="share.notes">Notes</label>
+                  <textarea id="notes" name="notes"></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Step 6 -->
+            <section class="step-panel" data-step="6" aria-labelledby="st6" hidden>
+              <p class="step-progress" data-progress></p>
+              <h2 id="st6" tabindex="-1" data-i18n="share.s6">Privacy and consent</h2>
+              <p data-i18n="share.s6Intro">Please confirm each statement before you continue.</p>
+              <div class="stack">
+                <fieldset>
+                  <legend data-i18n="share.confirmLegend">I understand that</legend>
+                  <label class="check"><input type="checkbox" name="cNotSent" required> <span data-i18n="share.cNotSent">nothing I write here is sent to the Byampiriye Foundation, and nothing is published.</span></label>
+                  <label class="check"><input type="checkbox" name="cLocal" required> <span data-i18n="share.cLocal">my draft is saved only in this browser on this device, without encryption.</span></label>
+                  <label class="check"><input type="checkbox" name="cDevice" required> <span data-i18n="share.cDevice">other people who use this device may be able to read my draft.</span></label>
+                  <label class="check"><input type="checkbox" name="cRights" required> <span data-i18n="share.cRights">I am a relative, or I have the family's agreement to prepare this story.</span></label>
+                </fieldset>
+                <fieldset>
+                  <legend data-i18n="share.pubLegend">If I later send this story to the foundation, my wish is:</legend>
+                  <label class="check"><input type="radio" name="publish" value="private" checked> <span data-i18n="share.pubPrivate">Keep it private. Do not publish it.</span></label>
+                  <label class="check"><input type="radio" name="publish" value="anonymous"> <span data-i18n="share.pubAnon">It may be published after review, without my name.</span></label>
+                  <label class="check"><input type="radio" name="publish" value="named"> <span data-i18n="share.pubNamed">It may be published after review, with my relationship shown.</span></label>
+                </fieldset>
+                <p class="note" data-i18n="share.pubNote">This is only a wish written in your draft. A decision about publication can only be made later, in writing, with the foundation.</p>
+              </div>
+            </section>
+
+            <!-- Step 7 -->
+            <section class="step-panel" data-step="7" aria-labelledby="st7" hidden>
+              <p class="step-progress" data-progress></p>
+              <h2 id="st7" tabindex="-1" data-i18n="share.s7">Review</h2>
+              <p data-i18n="share.s7Intro">Check your draft. You can go back to any step to change it.</p>
+              <dl class="review-list" id="review-summary"></dl>
+
+              <div class="btn-row mt-lg">
+                <button type="button" class="btn btn-ghost" id="download-draft" data-i18n="share.download">Download a copy</button>
+                <button type="button" class="btn btn-ghost" id="print-draft" data-i18n="share.print">Print</button>
+                <button type="button" class="btn btn-danger" id="delete-draft" data-i18n="share.delete">Delete draft</button>
+              </div>
+            </section>
+
+            <div class="step-nav">
+              <button type="button" class="btn btn-ghost" id="step-back" data-i18n="share.back">Back</button>
+              <div class="btn-row">
+                <button type="button" class="btn btn-ghost" id="save-draft" data-i18n="share.save">Save draft</button>
+                <button type="button" class="btn btn-primary" id="step-next" data-i18n="share.next">Continue</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
