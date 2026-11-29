@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Stories — Never Forgotten Rwanda</title>
+  <meta name="description" content="Search and filter memorial profiles in the Never Forgotten Rwanda archive.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e1014">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="explore">
+  <div id="site-header"></div>
+  <noscript><p class="noscript">Search and filtering need JavaScript. Please enable it to explore the archive.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="explore.eyebrow">The archive</p>
+        <h1 data-i18n="explore.title">Explore Stories</h1>
+        <p class="lead" data-i18n="explore.lead">Search by name or alternate spelling, and filter by year, place, profession, or documentation status.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <form id="filters" class="filters" role="search" aria-label="Filter memorial profiles" data-i18n-attr="aria-label:explore.formLabel" novalidate>
+          <div class="field field-wide">
+            <label for="f-q" data-i18n="explore.search">Name or alternate spelling</label>
+            <input id="f-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="For example: Mukamana" data-i18n-attr="placeholder:explore.searchPh">
+          </div>
+          <div class="field field-year">
+            <label for="f-from" data-i18n="explore.from">From year</label>
+            <input id="f-from" name="from" type="number" inputmode="numeric" min="1900" max="2100" step="1">
+          </div>
+          <div class="field field-year">
+            <label for="f-to" data-i18n="explore.to">To year</label>
+            <input id="f-to" name="to" type="number" inputmode="numeric" min="1900" max="2100" step="1">
+          </div>
+          <div class="field">
+            <label for="f-loc" data-i18n="explore.location">Location</label>
+            <select id="f-loc" name="loc">
+              <option value="" data-i18n="explore.allLocations">All locations</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-prof" data-i18n="explore.profession">Profession</label>
+            <select id="f-prof" name="prof">
+              <option value="" data-i18n="explore.allProfessions">All professions</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-status" data-i18n="explore.status">Status</label>
+            <select id="f-status" name="status">
+              <option value="" data-i18n="explore.allStatuses">All statuses</option>
+              <option value="confirmed" data-i18n="status.confirmed">Confirmed death</option>
+              <option value="reported" data-i18n="status.reported">Reported death</option>
+              <option value="missing" data-i18n="status.missing">Missing</option>
+              <option value="unresolved" data-i18n="status.unresolved">Unresolved</option>
+              <option value="review" data-i18n="status.review">Under review</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-sort" data-i18n="explore.sort">Sort by</label>
+            <select id="f-sort" name="sort">
+              <option value="name-asc" data-i18n="explore.sortNameAsc">Name (A–Z)</option>
+              <option value="name-desc" data-i18n="explore.sortNameDesc">Name (Z–A)</option>
+              <option value="year-asc" data-i18n="explore.sortYearAsc">Year (earliest first)</option>
+              <option value="year-desc" data-i18n="explore.sortYearDesc">Year (latest first)</option>
+            </select>
+          </div>
+          <div class="filter-actions">
+            <button type="reset" class="btn btn-small btn-ghost" data-i18n="explore.reset">Clear filters</button>
+            <div class="view-toggle" role="group" aria-label="View" data-i18n-attr="aria-label:explore.view">
+              <button type="button" data-view="grid" aria-pressed="true" data-i18n="explore.grid">Grid</button>
+              <button type="button" data-view="list" aria-pressed="false" data-i18n="explore.list">List</button>
+            </div>
+          </div>
+        </form>
+        <p class="note" data-i18n="explore.yearNote">“Year” means the year of death or, when a person is missing, the year they were last seen. Every profile shown is a fictional demonstration.</p>
+
+        <p id="results-count" class="results-count" role="status" aria-live="polite"></p>
+        <div id="results" class="card-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
