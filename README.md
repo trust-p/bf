@@ -26,7 +26,7 @@ Double-click `index.html`. Everything works offline.
 
 ## Before real launch
 
-- **Every person in `js/data.js` is fictional.** Replace them only with reviewed records that have written family consent. Anything in `data.js` is public.
+- **The people in `js/data.js` are real.** Records are summarised from cited public sources and must be reviewed by the foundation. Family submissions need written consent. Anything in `data.js` is public.
 - Never put unconsented memories, private testimony, or contact details in `data.js`.
 - Add the foundation's official contact address in `contact.html` and `corrections.html`. Search for `contact address to be added`.
 - Have native speakers review the **Kinyarwanda** and **French** interface strings in `js/main.js`.

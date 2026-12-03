@@ -41,7 +41,7 @@
     "site.tagline": "Every Life Has a Story. Every Story Deserves to Be Remembered.",
     "site.projectOf": "Never Forgotten Rwanda is a project of the Byampiriye Foundation.",
     "skip": "Skip to main content",
-    "demo.banner": "Demonstration archive — every person shown on this site is fictional.",
+    "demo.banner": "Records are summarised from public sources and await review by the foundation.",
     "nav.menu": "Menu",
     "nav.label": "Main navigation",
     "nav.footer": "Footer",
@@ -100,10 +100,10 @@
     "card.died": "Died",
     "card.lastSeen": "Last seen",
     "card.read": "Read their story",
-    "card.fictional": "Fictional demonstration",
+    "card.publicSource": "From public sources",
     "card.yearUnknown": "Year unknown",
 
-    "stat.profiles": "Demonstration profiles",
+    "stat.profiles": "Profiles in this archive",
     "stat.memories": "Consented family memories",
     "stat.sources": "Recorded sources",
     "stat.locations": "Locations represented",
@@ -123,7 +123,7 @@
     "explore.emptyReset": "Clear all filters",
 
     "m.notPublic": "This page is not public.",
-    "m.notPublicText": "The link may be incomplete, or the record may not have been published. A memorial page appears only after review and with the family's consent.",
+    "m.notPublicText": "The link may be incomplete, or the record may not have been published.",
     "m.back": "Back to Explore Stories",
     "m.contents": "On this page",
     "m.who": "Who They Were",
@@ -142,16 +142,17 @@
     "m.copyFail": "Could not copy automatically. Select the address and copy it manually.",
     "m.fileNote": "You are viewing this site from your own computer, so this address only works on this device. Once the site is published, it will be a public web address.",
     "m.status": "Documentation status",
-    "m.reviewed": "Last reviewed",
+    "m.reviewed": "Sources last checked",
     "m.recordType": "Record type",
     "m.profession": "Profession",
     "m.location": "Location",
     "m.alt": "Also written",
+    "m.photo": "Photo",
     "m.noEntries": "Nothing has been recorded in this category.",
     "m.noMemories": "No consented memories have been published for this page.",
     "m.noSources": "No sources have been recorded.",
     "m.correction": "See an error? Request a correction",
-    "m.fictional": "This is a fictional demonstration profile. The person on this page is not historical, and every source listed is invented for demonstration.",
+    "m.publicSource": "This page is about a real person. It is summarised from the public sources listed below, has not yet been reviewed by the foundation, and was not submitted by the family. Family members may ask for a correction or removal.",
 
     "share.stepOf": "Step {n} of {total}",
     "share.errRequired": "Please fill in the required fields marked with an asterisk (*).",
@@ -177,7 +178,7 @@
     "site.tagline": "Chaque vie a une histoire. Chaque histoire mérite qu'on s'en souvienne.",
     "site.projectOf": "Never Forgotten Rwanda est un projet de la Byampiriye Foundation.",
     "skip": "Aller au contenu principal",
-    "demo.banner": "Archive de démonstration — toutes les personnes présentées sur ce site sont fictives.",
+    "demo.banner": "Les dossiers sont résumés à partir de sources publiques et attendent l'examen de la fondation.",
     "nav.menu": "Menu",
     "nav.label": "Navigation principale",
     "nav.footer": "Pied de page",
@@ -236,10 +237,10 @@
     "card.died": "Décédé(e) en",
     "card.lastSeen": "Vu(e) pour la dernière fois en",
     "card.read": "Lire son histoire",
-    "card.fictional": "Démonstration fictive",
+    "card.publicSource": "Sources publiques",
     "card.yearUnknown": "Année inconnue",
 
-    "stat.profiles": "Profils de démonstration",
+    "stat.profiles": "Profils dans cette archive",
     "stat.memories": "Souvenirs familiaux publiés avec consentement",
     "stat.sources": "Sources enregistrées",
     "stat.locations": "Lieux représentés",
@@ -259,7 +260,7 @@
     "explore.emptyReset": "Effacer tous les filtres",
 
     "m.notPublic": "Cette page n'est pas publique.",
-    "m.notPublicText": "Le lien est peut-être incomplet, ou le dossier n'a pas été publié. Une page mémorielle n'apparaît qu'après examen et avec le consentement de la famille.",
+    "m.notPublicText": "Le lien est peut-être incomplet, ou le dossier n'a pas été publié.",
     "m.back": "Retour aux histoires",
     "m.contents": "Sur cette page",
     "m.who": "Qui était cette personne",
@@ -278,16 +279,17 @@
     "m.copyFail": "Copie automatique impossible. Sélectionnez l'adresse et copiez-la manuellement.",
     "m.fileNote": "Vous consultez ce site depuis votre propre ordinateur : cette adresse ne fonctionne donc que sur cet appareil. Une fois le site publié, ce sera une adresse web publique.",
     "m.status": "Statut de documentation",
-    "m.reviewed": "Dernier examen",
+    "m.reviewed": "Dernière vérification des sources",
     "m.recordType": "Type de dossier",
     "m.profession": "Profession",
     "m.location": "Lieu",
     "m.alt": "Autres orthographes",
+    "m.photo": "Photo",
     "m.noEntries": "Rien n'a été enregistré dans cette catégorie.",
     "m.noMemories": "Aucun souvenir n'a été publié avec consentement pour cette page.",
     "m.noSources": "Aucune source n'a été enregistrée.",
     "m.correction": "Une erreur ? Demander une correction",
-    "m.fictional": "Ceci est un profil de démonstration fictif. La personne présentée sur cette page n'est pas historique, et toutes les sources indiquées sont inventées pour la démonstration.",
+    "m.publicSource": "Cette page concerne une personne réelle. Elle est résumée à partir des sources publiques citées ci-dessous, n'a pas encore été examinée par la fondation et n'a pas été transmise par la famille. Les proches peuvent demander une correction ou un retrait.",
 
     "share.stepOf": "Étape {n} sur {total}",
     "share.errRequired": "Veuillez remplir les champs obligatoires marqués d'un astérisque (*).",
@@ -313,11 +315,11 @@
     "home.ctaExplore": "Découvrir leurs histoires",
     "home.ctaShare": "Partager l'histoire d'un proche",
     "home.livesTitle": "Plus que des noms. C'étaient des vies humaines.",
-    "home.livesText": "Chaque page mémorielle réunit qui était la personne, ce que l'on sait d'elle et les sources sur lesquelles cela repose. Les profils présentés ici sont des démonstrations fictives de l'apparence qu'auront les vraies pages, après examen et avec le consentement des familles.",
+    "home.livesText": "Chaque page mémorielle réunit qui était la personne, ce que l'on sait d'elle et les sources utilisées. Les profils présentés ici concernent des personnes réelles et sont résumés à partir de sources publiques.",
     "home.allStories": "Voir toutes les histoires",
     "home.countsTitle": "L'archive en un coup d'œil",
-    "home.countsLabel": "Chiffres de démonstration.",
-    "home.countsNote": "Ces chiffres sont calculés dans votre navigateur à partir des dossiers fictifs du fichier de données de ce site. Ils ne constituent pas un recensement historique et ne disent rien du nombre réel de personnes disparues.",
+    "home.countsLabel": "Chiffres de démonstration, et non un recensement historique.",
+    "home.countsNote": "Ces chiffres ne comptent que les quelques dossiers du fichier de données de ce site. Ils ne disent rien du nombre réel de personnes perdues.",
     "home.voicesTitle": "Voix des familles",
     "home.voicesText": "Un souvenir n'apparaît ici que lorsque la personne qui l'a partagé a consenti à sa publication.",
     "home.allVoices": "Lire toutes les voix des familles",
@@ -334,12 +336,17 @@
     "home.closingBtn": "Préserver sa mémoire",
 
     /* Explore */
+    "ext.title": "Chercher dans une autre archive",
+    "ext.text": "Rwandan Lives Matter est un site distinct, doté de sa propre recherche. C'est une initiative militante indépendante, qui ne fait pas partie de ce projet ; ses opinions n'engagent qu'elle.",
+    "ext.warn": "La Byampiriye Foundation n'a pas vérifié ses dossiers, et un lien ne vaut pas approbation. Certaines pages décrivent des violences réelles ou contiennent des allégations qui peuvent être contestées.",
+    "ext.button": "Ouvrir Rwandan Lives Matter (nouvel onglet)",
+    "privacy.localView": "votre choix d'affichage en grille ou en liste sur la page Explorer ;",
     "explore.eyebrow": "L'archive",
     "explore.title": "Explorer les histoires",
     "explore.lead": "Recherchez par nom ou par autre orthographe, et filtrez par année, lieu, profession ou statut de documentation.",
     "explore.formLabel": "Filtrer les profils",
     "explore.search": "Nom ou autre orthographe",
-    "explore.searchPh": "Par exemple : Mukamana",
+    "explore.searchPh": "Par exemple : Mihigo",
     "explore.from": "De l'année",
     "explore.to": "À l'année",
     "explore.location": "Lieu",
@@ -357,7 +364,7 @@
     "explore.view": "Affichage",
     "explore.grid": "Grille",
     "explore.list": "Liste",
-    "explore.yearNote": "« Année » désigne l'année du décès ou, lorsqu'une personne est disparue, l'année où elle a été vue pour la dernière fois. Chaque profil présenté est une démonstration fictive.",
+    "explore.yearNote": "« Année » désigne l'année du décès ou, lorsqu'une personne est disparue, l'année où elle a été vue pour la dernière fois.",
 
     /* Timeline */
     "timeline.eyebrow": "Contexte",
@@ -495,7 +502,7 @@
     "about.not2": "Ce n'est pas un recensement. Ses chiffres ne décrivent que les dossiers de cette archive.",
     "about.not3": "Elle ne décerne pas de titres. Nous n'appelons pas quelqu'un un héros simplement parce qu'un proche a écrit à son sujet.",
     "about.stageTitle": "Étape actuelle",
-    "about.stage1": "Ce site est une première version statique. Chaque personne présentée est une démonstration fictive, créée pour montrer comment fonctionneront les pages mémorielles. Aucun témoignage réel n'a été publié.",
+    "about.stage1": "Ceci est une première version statique. Ses dossiers concernent des personnes réelles, sont résumés à partir de sources publiques et attendent l'examen de la fondation. Aucun témoignage familial privé n'a été publié.",
     "about.stage2": "Comme le site n'a pas de serveur, il ne peut pas recevoir de contributions. Les familles qui souhaitent partager une histoire peuvent préparer un brouillon dans leur propre navigateur et écrire plus tard à la fondation.",
 
     /* Methodology */
@@ -507,11 +514,11 @@
     "method.statusTitle": "Statut de documentation",
     "method.statusIntro": "Chaque page indique un statut et la date de son dernier examen.",
     "method.reviewTitle": "Comment un dossier est examiné",
-    "method.review1": "Un membre de la famille contacte la fondation et donne son consentement par écrit.",
+    "method.review1": "Un dossier part soit de sources publiques citées, soit d'une famille qui contacte la fondation et donne son consentement par écrit.",
     "method.review2": "Les relecteurs classent chaque information dans l'une des cinq catégories.",
     "method.review3": "Lorsque c'est possible, les documents sont comparés à des sources indépendantes.",
-    "method.review4": "La famille lit le projet de page avant toute publication.",
-    "method.review5": "La page est publiée avec son statut et sa date d'examen, et reste ouverte à la correction.",
+    "method.review4": "Pour un dossier transmis par une famille, celle-ci lit d'abord le projet de page. Une page issue uniquement de sources publiques l'indique, et la famille peut demander une correction ou un retrait.",
+    "method.review5": "Une page est publiée avec son statut et la date de vérification de ses sources, et reste ouverte à la correction. Une page en attente d'examen par la fondation l'indique.",
     "method.writingTitle": "Notre façon d'écrire",
     "method.writing1": "Nous utilisons un langage neutre et évitons les détails violents.",
     "method.writing2": "Nous ne nommons aucune personne comme responsable sauf si un tribunal a statué, et nous citons alors la décision.",
@@ -540,13 +547,13 @@
 
     /* Privacy */
     "legal.eyebrow": "Politiques",
-    "legal.updated": "Dernière mise à jour : 27 novembre 2026.",
+    "legal.updated": "Dernière mise à jour : 3 décembre 2026.",
     "privacy.title": "Politique de confidentialité",
     "privacy.lead": "En bref : ce site ne collecte pas vos informations personnelles.",
     "privacy.collectTitle": "Ce que nous collectons",
     "privacy.collect1": "Rien. Ce site est statique. Il n'a ni code côté serveur, ni base de données, ni formulaire de contact qui envoie des messages, ni cookies, ni statistiques de visite, ni publicité, ni suivi. Il ne charge aucune police ni aucun script provenant d'autres entreprises.",
     "privacy.localTitle": "Ce qui est stocké dans votre propre navigateur",
-    "privacy.local1": "Le site utilise le localStorage de votre navigateur pour deux choses seulement. Ces informations restent sur votre appareil et ne nous sont jamais envoyées :",
+    "privacy.local1": "Le site utilise le localStorage de votre navigateur pour trois choses seulement. Ces informations restent sur votre appareil et ne nous sont jamais envoyées :",
     "privacy.local2": "votre choix de langue (kinyarwanda, anglais ou français) ;",
     "privacy.local3": "un brouillon d'histoire, uniquement si vous choisissez d'en enregistrer un sur la page Partager une histoire.",
     "privacy.local4": "Le brouillon n'est pas chiffré. Toute personne utilisant le même appareil et le même navigateur pourrait le lire.",
@@ -555,17 +562,18 @@
     "privacy.hostTitle": "Hébergement",
     "privacy.host1": "Lorsque ce site est publié sur GitHub Pages, GitHub, en tant qu'hébergeur, peut enregistrer des informations techniques comme les adresses IP dans ses journaux de serveur. Ce traitement est décrit dans la déclaration de confidentialité de GitHub. Nous ne recevons ni n'utilisons ces journaux.",
     "privacy.linksTitle": "Liens externes",
-    "privacy.links1": "La chronologie renvoie à des sources publiques sur d'autres sites. Ces sites ont leurs propres politiques de confidentialité.",
+    "privacy.links1": "La chronologie et la page Explorer les histoires renvoient à d'autres sites. Ces sites ont leurs propres politiques de confidentialité.",
     "privacy.lettersTitle": "Si vous écrivez à la fondation",
     "privacy.letters1": "Tout ce que vous choisissez d'envoyer par courrier ou par courriel est traité en dehors de ce site. La fondation expliquera comment elle conserve cette correspondance lorsque ses coordonnées officielles seront publiées.",
 
     /* Terms */
     "terms.title": "Conditions d'utilisation",
+    "terms.updated": "Dernière mise à jour : 3 décembre 2026.",
     "terms.lead": "Merci d'utiliser cette archive avec le même respect que dans un lieu de mémoire.",
     "terms.purposeTitle": "Objet",
     "terms.purpose1": "Never Forgotten Rwanda est une archive de mémoire de la Byampiriye Foundation. Elle est proposée à des fins de mémoire, d'éducation et de recherche.",
-    "terms.demoTitle": "Contenu de démonstration",
-    "terms.demo1": "Toutes les personnes actuellement présentées sur ce site sont fictives. Elles ne doivent pas être citées ni partagées comme si elles étaient réelles.",
+    "terms.demoTitle": "Dossiers issus de sources publiques",
+    "terms.demo1": "Les personnes présentées sur ce site sont réelles. Leurs pages résument des sources publiques et attendent l'examen de la fondation. Vérifiez les sources citées avant de les utiliser.",
     "terms.accuracyTitle": "Exactitude",
     "terms.accuracy1": "Nous travaillons avec soin, mais les dossiers peuvent être incomplets ou contenir des erreurs. Les témoignages familiaux, les témoignages oculaires et les allégations sont présentés pour ce qu'ils sont, et non comme des faits établis. Rien sur ce site ne constitue une décision juridique.",
     "terms.respectTitle": "Utilisation respectueuse",
@@ -602,7 +610,7 @@
     "site.tagline": "Buri buzima bufite inkuru. Buri nkuru ikwiye kwibukwa.",
     "site.projectOf": "Never Forgotten Rwanda ni umushinga wa Byampiriye Foundation.",
     "skip": "Jya ku bikubiye muri iyi paji",
-    "demo.banner": "Ububiko bw'igerageza — abantu bose bagaragara kuri uru rubuga ni abahimbano.",
+    "demo.banner": "Inyandiko zavuye mu nkomoko rusange kandi zitegereje gusuzumwa na fondasiyo.",
     "nav.menu": "Urutonde",
     "nav.label": "Ibice by'urubuga",
     "nav.footer": "Igice cyo hasi",
@@ -661,10 +669,10 @@
     "card.died": "Yapfuye",
     "card.lastSeen": "Yaherukaga kubonwa",
     "card.read": "Soma inkuru ye",
-    "card.fictional": "Urugero rw'impimbano",
+    "card.publicSource": "Inkomoko rusange",
     "card.yearUnknown": "Umwaka ntuzwi",
 
-    "stat.profiles": "Imyirondoro y'igerageza",
+    "stat.profiles": "Imyirondoro iri muri ubu bubiko",
     "stat.memories": "Ibyibukwa by'imiryango byemerewe gutangazwa",
     "stat.sources": "Inkomoko zanditswe",
     "stat.locations": "Ahantu hagaragara",
@@ -684,7 +692,7 @@
     "explore.emptyReset": "Siba ibyo wahisemo byose",
 
     "m.notPublic": "Iyi paji ntabwo ari rusange.",
-    "m.notPublicText": "Ihuza rishobora kuba rituzuye, cyangwa iyi nyandiko ntiratangazwa. Paji y'urwibutso igaragara gusa nyuma yo gusuzumwa no kwemerwa n'umuryango.",
+    "m.notPublicText": "Ihuza rishobora kuba rituzuye, cyangwa iyi nyandiko ntiratangazwa.",
     "m.back": "Subira ku nkuru",
     "m.contents": "Kuri iyi paji",
     "m.who": "Uwo yari we",
@@ -703,16 +711,17 @@
     "m.copyFail": "Ntibyakunze gukoporora. Hitamo aderesi uyikoporore wowe ubwawe.",
     "m.fileNote": "Urimo kureba uru rubuga uri kuri mudasobwa yawe, bityo iyi aderesi ikora kuri iki gikoresho gusa. Urubuga nirumara gutangazwa, izaba aderesi rusange.",
     "m.status": "Uko inyandiko ihagaze",
-    "m.reviewed": "Isuzuma riheruka",
+    "m.reviewed": "Igihe inkomoko ziherukira kugenzurwa",
     "m.recordType": "Ubwoko bw'inyandiko",
     "m.profession": "Umwuga",
     "m.location": "Ahantu",
     "m.alt": "Indi myandikire",
+    "m.photo": "Ifoto",
     "m.noEntries": "Nta kintu cyanditswe muri iki cyiciro.",
     "m.noMemories": "Nta byibukwa byemerewe gutangazwa kuri iyi paji.",
     "m.noSources": "Nta nkomoko zanditswe.",
     "m.correction": "Wabonye ikosa? Saba ko rikosorwa",
-    "m.fictional": "Uyu ni umwirondoro w'impimbano w'igerageza. Umuntu uri kuri iyi paji ntiyabayeho mu mateka, kandi inkomoko zose zivugwa zahimbwe ku bw'igerageza.",
+    "m.publicSource": "Iyi paji ivuga umuntu wabayeho koko. Yavuye mu nkomoko rusange zavuzwe hasi, ntirasuzumwa na fondasiyo kandi ntiyatanzwe n'umuryango. Abo mu muryango bashobora gusaba ko ikosorwa cyangwa ikurwaho.",
 
     "share.stepOf": "Intambwe ya {n} kuri {total}",
     "share.errRequired": "Uzuza ibisabwa byashyizweho akanyenyeri (*).",
@@ -738,11 +747,11 @@
     "home.ctaExplore": "Sura inkuru zabo",
     "home.ctaShare": "Sangiza inkuru y'uwawe",
     "home.livesTitle": "Barenze kuba amazina. Bari ubuzima bw'abantu.",
-    "home.livesText": "Buri paji y'urwibutso ihuriza hamwe uwo umuntu yari we, ibimuzwiho, n'inkomoko z'ayo makuru. Imyirondoro igaragara hano ni ingero z'impimbano zerekana uko paji nyakuri zizaba zimeze nyuma yo gusuzumwa no kwemerwa n'imiryango.",
+    "home.livesText": "Buri paji y'urwibutso ihuriza hamwe uwo umuntu yari we, ibimuzwiho, n'inkomoko z'ayo makuru. Imyirondoro iri hano ni iy'abantu babayeho koko, yavuye mu nkomoko rusange.",
     "home.allStories": "Reba inkuru zose",
     "home.countsTitle": "Ububiko mu ncamake",
-    "home.countsLabel": "Imibare y'igerageza.",
-    "home.countsNote": "Iyi mibare ibarwa na mushakisha yawe ishingiye ku nyandiko z'impimbano ziri mu idosiye y'amakuru y'uru rubuga. Si ibarura ry'amateka, kandi ntigaragaza umubare nyawo w'abantu twabuze.",
+    "home.countsLabel": "Imibare y'igerageza, si ibarura ry'amateka.",
+    "home.countsNote": "Iyi mibare ibara gusa inyandiko nke ziri mu idosiye y'amakuru y'uru rubuga. Ntigaragaza umubare nyawo w'abantu twabuze.",
     "home.voicesTitle": "Amajwi y'imiryango",
     "home.voicesText": "Icyibukwa kigaragara hano gusa iyo uwagitanze yemeye ko gitangazwa.",
     "home.allVoices": "Soma amajwi yose y'imiryango",
@@ -759,12 +768,17 @@
     "home.closingBtn": "Bungabunga urwibutso rwe",
 
     /* Explore */
+    "ext.title": "Shakisha mu bundi bubiko",
+    "ext.text": "Rwandan Lives Matter ni urundi rubuga rufite uburyo bwarwo bwo gushakisha. Ni igikorwa cyigenga cy'ubuvugizi, kitari muri uyu mushinga, kandi ibitekerezo byacyo ni ibyacyo.",
+    "ext.warn": "Byampiriye Foundation ntiyagenzuye inyandiko zarwo, kandi gushyiraho ihuza ntibivuga kubyemeza. Zimwe muri paji zivuga ihohoterwa nyakuri cyangwa zirimo ibirego bishobora kugibwaho impaka.",
+    "ext.button": "Fungura Rwandan Lives Matter (mu idirishya rishya)",
+    "privacy.localView": "uburyo wahisemo bwo kugaragaza inkuru (amakarita cyangwa urutonde);",
     "explore.eyebrow": "Ububiko",
     "explore.title": "Sura inkuru",
     "explore.lead": "Shakisha ukoresheje izina cyangwa ubundi buryo ryandikwamo, kandi uhitemo umwaka, ahantu, umwuga cyangwa uko inyandiko ihagaze.",
     "explore.formLabel": "Hitamo imyirondoro",
     "explore.search": "Izina cyangwa ubundi buryo ryandikwamo",
-    "explore.searchPh": "Urugero: Mukamana",
+    "explore.searchPh": "Urugero: Mihigo",
     "explore.from": "Kuva mu mwaka",
     "explore.to": "Kugeza mu mwaka",
     "explore.location": "Ahantu",
@@ -782,7 +796,7 @@
     "explore.view": "Uburyo bwo kugaragaza",
     "explore.grid": "Amakarita",
     "explore.list": "Urutonde",
-    "explore.yearNote": "“Umwaka” bivuga umwaka w'urupfu cyangwa, ku muntu waburiwe irengero, umwaka yaherukaga kubonwamo. Buri mwirondoro ugaragara ni urugero rw'impimbano.",
+    "explore.yearNote": "“Umwaka” bivuga umwaka w'urupfu cyangwa, ku muntu waburiwe irengero, umwaka yaherukaga kubonwamo.",
 
     /* Timeline */
     "timeline.eyebrow": "Amateka",
@@ -920,7 +934,7 @@
     "about.not2": "Si ibarura. Imibare yabwo ivuga gusa inyandiko ziri muri ubu bubiko.",
     "about.not3": "Ntibutanga amazina y'icyubahiro. Ntitwita umuntu intwari kubera gusa ko uwo mu muryango we yamwanditseho.",
     "about.stageTitle": "Aho tugeze",
-    "about.stage1": "Uru rubuga ni verisiyo ya mbere idakoresha seriveri. Buri muntu ugaragaraho ni urugero rw'impimbano, rwakozwe kugira ngo herekanwe uko paji z'urwibutso zizakora. Nta buhamya nyakuri bwatangajwe.",
+    "about.stage1": "Iyi ni verisiyo ya mbere. Inyandiko zirimo ni iz'abantu babayeho koko, zavuye mu nkomoko rusange kandi zitegereje gusuzumwa na fondasiyo. Nta buhamya bwite bw'umuryango bwatangajwe.",
     "about.stage2": "Kubera ko urubuga rudafite seriveri, ntirushobora kwakira inkuru. Imiryango yifuza gusangiza inkuru ishobora gutegura inyandiko y'agateganyo muri mushakisha yayo, hanyuma ikazandikira fondasiyo nyuma.",
 
     /* Methodology */
@@ -932,11 +946,11 @@
     "method.statusTitle": "Uko inyandiko ihagaze",
     "method.statusIntro": "Buri paji igaragaza uko ihagaze n'itariki iheruka gusuzumwaho.",
     "method.reviewTitle": "Uko inyandiko isuzumwa",
-    "method.review1": "Uwo mu muryango yandikira fondasiyo kandi agatanga uruhushya mu nyandiko.",
+    "method.review1": "Inyandiko itangirira ku nkomoko rusange zivugwa, cyangwa ku muryango wandikira fondasiyo ugatanga uruhushya mu nyandiko.",
     "method.review2": "Abasuzuma bashyira buri makuru mu cyiciro kimwe muri bitanu.",
     "method.review3": "Aho bishoboka, inyandiko zigereranywa n'izindi nkomoko zigenga.",
-    "method.review4": "Umuryango usoma paji y'agateganyo mbere y'uko hagira igitangazwa.",
-    "method.review5": "Paji itangazwa hamwe n'uko ihagaze n'itariki yasuzumiweho, kandi igakomeza kwemera gukosorwa.",
+    "method.review4": "Iyo inyandiko yatanzwe n'umuryango, umuryango ubanza gusoma paji y'agateganyo. Paji yavuye mu nkomoko rusange gusa irabivuga, kandi umuryango ushobora gusaba ko ikosorwa cyangwa ikurwaho.",
+    "method.review5": "Paji itangazwa hamwe n'uko ihagaze n'itariki inkomoko zagenzuriweho, kandi igakomeza kwemera gukosorwa. Paji igitegereje gusuzumwa na fondasiyo irabivuga.",
     "method.writingTitle": "Uko twandika",
     "method.writing1": "Dukoresha imvugo itabogamye kandi twirinda ibisobanuro biteye ubwoba.",
     "method.writing2": "Ntituvuga izina ry'umuntu nk'uwabigizemo uruhare keretse urukiko rwarabifasheho icyemezo, kandi icyo gihe tugaragaza icyo cyemezo.",
@@ -965,13 +979,13 @@
 
     /* Privacy */
     "legal.eyebrow": "Amabwiriza",
-    "legal.updated": "Byavuguruwe bwa nyuma: 27 Ugushyingo 2026.",
+    "legal.updated": "Byavuguruwe bwa nyuma: 3 Ukuboza 2026.",
     "privacy.title": "Politiki y'ibanga",
     "privacy.lead": "Muri make: uru rubuga ntirukusanya amakuru yawe bwite.",
     "privacy.collectTitle": "Ibyo dukusanya",
     "privacy.collect1": "Nta na kimwe. Uru rubuga ntirukoresha seriveri. Nta bubiko bw'amakuru, nta fishi yohereza ubutumwa, nta cookies, nta mibare y'abasura, nta matangazo, nta gukurikirana abantu. Nta myandikire cyangwa porogaramu rukura ku zindi sosiyete.",
     "privacy.localTitle": "Ibibikwa muri mushakisha yawe",
-    "privacy.local1": "Urubuga rukoresha localStorage ya mushakisha yawe ku bintu bibiri gusa. Ayo makuru aguma ku gikoresho cyawe kandi ntiyigera atwoherezwa:",
+    "privacy.local1": "Urubuga rukoresha localStorage ya mushakisha yawe ku bintu bitatu gusa. Ayo makuru aguma ku gikoresho cyawe kandi ntiyigera atwoherezwa:",
     "privacy.local2": "ururimi wahisemo (Ikinyarwanda, Icyongereza cyangwa Igifaransa);",
     "privacy.local3": "inyandiko y'inkuru y'agateganyo, gusa niba uhisemo kuyibika kuri paji ya Sangiza inkuru.",
     "privacy.local4": "Iyo nyandiko ntiba ihishwe mu ibanga. Umuntu wese ukoresha igikoresho na mushakisha bimwe ashobora kuyisoma.",
@@ -980,17 +994,18 @@
     "privacy.hostTitle": "Aho urubuga rubitswe",
     "privacy.host1": "Iyo uru rubuga rushyizwe kuri GitHub Pages, GitHub, nk'urubitse, ishobora kwandika amakuru ya tekiniki nka aderesi za IP mu bitabo byayo bya seriveri. Ibyo bisobanurwa muri politiki y'ibanga ya GitHub. Twebwe ntitwakira kandi ntidukoresha ayo makuru.",
     "privacy.linksTitle": "Amahuza ajya ahandi",
-    "privacy.links1": "Ingengabihe ifite amahuza ajya ku nkomoko rusange ziri ku zindi mbuga. Izo mbuga zifite politiki zazo z'ibanga.",
+    "privacy.links1": "Ingengabihe na paji ya Sura inkuru bifite amahuza ajya ku zindi mbuga. Izo mbuga zifite politiki zazo z'ibanga.",
     "privacy.lettersTitle": "Niwandikira fondasiyo",
     "privacy.letters1": "Icyo uhisemo kohereza cyose ukoresheje iposita cyangwa imeyili gicungwa hanze y'uru rubuga. Fondasiyo izasobanura uko ibika izo nyandiko igihe aderesi zayo zemewe zizaba zatangajwe.",
 
     /* Terms */
     "terms.title": "Amabwiriza y'ikoreshwa",
+    "terms.updated": "Byavuguruwe bwa nyuma: 3 Ukuboza 2026.",
     "terms.lead": "Turagusaba gukoresha ubu bubiko n'icyubahiro nk'icyo wagaragaza ahantu ho kwibukira.",
     "terms.purposeTitle": "Intego",
     "terms.purpose1": "Never Forgotten Rwanda ni ububiko bw'urwibutso bwa Byampiriye Foundation. Bugenewe kwibuka, uburezi n'ubushakashatsi.",
-    "terms.demoTitle": "Ibikubiyemo by'igerageza",
-    "terms.demo1": "Abantu bose bagaragara ubu kuri uru rubuga ni abahimbano. Ntibagomba kuvugwa cyangwa gusangizwa nk'aho babayeho koko.",
+    "terms.demoTitle": "Inyandiko zavuye mu nkomoko rusange",
+    "terms.demo1": "Abantu bagaragara kuri uru rubuga babayeho koko. Paji zabo ni incamake z'inkomoko rusange kandi zitegereje gusuzumwa na fondasiyo. Banza ugenzure inkomoko zavuzwe mbere yo kuzikoresha.",
     "terms.accuracyTitle": "Ukuri kw'amakuru",
     "terms.accuracy1": "Dukora mu bwitonzi, ariko inyandiko zishobora kutuzura cyangwa kugira amakosa. Ubuhamya bw'umuryango, ubw'abiboneye n'ibirego bigaragazwa uko biri, si nk'ukuri kwemejwe. Nta kiri kuri uru rubuga ari icyemezo cy'urukiko.",
     "terms.respectTitle": "Gukoresha mu cyubahiro",
@@ -1267,10 +1282,19 @@
   /* ======================================================================
      Shared card and voice markup
      ====================================================================== */
+  /* A photo when the record has one (image: { src, credit, optional url, position, alt, wide }), otherwise initials. */
+  function portraitHTML(p, extraClass) {
+    var cls = "portrait" + (extraClass ? " " + extraClass : "");
+    if (!p.image) return '<div class="' + cls + '" aria-hidden="true">' + esc(initials(p.name)) + "</div>";
+    if (p.image.wide) cls += " portrait-wide"; // shows the whole photo instead of a circle
+    return '<div class="' + cls + '"><img src="' + esc(p.image.src) + '" alt="' + (extraClass ? esc(p.image.alt || p.name) : "") + '"' +
+      (p.image.position ? ' style="object-position: ' + esc(p.image.position) + '"' : "") + "></div>";
+  }
+
   function cardHTML(p) {
     var meta = [yearsText(p), p.profession, p.location].filter(Boolean).map(esc).join(" · ");
     return '<article class="card">' +
-      '<div class="portrait" aria-hidden="true">' + esc(initials(p.name)) + "</div>" +
+      portraitHTML(p, "") +
       '<div class="card-body">' +
         '<h3><a href="' + memorialHref(p) + '">' + esc(p.name) + "</a></h3>" +
         '<p class="meta">' + meta + "</p>" +
@@ -1278,7 +1302,7 @@
       '<div class="badge-row">' + statusBadge(p.status) + "</div>" +
       '<p class="intro" lang="en">' + esc(p.intro) + "</p>" +
       '<div class="card-foot">' +
-        '<span class="badge badge-fictional">' + esc(t("card.fictional")) + "</span>" +
+        '<span class="badge badge-source">' + esc(t("card.publicSource")) + "</span>" +
         '<span class="read-more" aria-hidden="true">' + esc(t("card.read")) + " →</span>" +
       "</div>" +
     "</article>";
@@ -1507,7 +1531,9 @@
       ? '<ul class="source-list" lang="en">' + p.sources.map(function (s) {
           return "<li>" +
             '<span class="s-type">' + esc(s.type) + (s.date ? " · " + esc(s.date) : "") + "</span>" +
-            '<strong class="s-title">' + esc(s.title) + "</strong>" +
+            '<strong class="s-title">' + (s.url
+              ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.title) + '<span class="visually-hidden" lang="' + lang + '"> ' + esc(t("tl.external")) + "</span></a>"
+              : esc(s.title)) + "</strong>" +
             (s.note ? '<span class="s-note">' + esc(s.note) + "</span>" : "") +
           "</li>";
         }).join("") + "</ul>"
@@ -1534,22 +1560,26 @@
     root.innerHTML =
       '<section class="memorial-hero"><div class="container">' +
         '<div class="memorial-head">' +
-          '<div class="portrait portrait-lg" aria-hidden="true">' + esc(initials(p.name)) + "</div>" +
+          portraitHTML(p, "portrait-lg") +
           "<div>" +
             '<div class="badge-row">' + statusBadge(p.status) +
-              '<span class="badge badge-fictional">' + esc(t("card.fictional")) + "</span></div>" +
+              '<span class="badge badge-source">' + esc(t("card.publicSource")) + "</span></div>" +
             "<h1>" + esc(p.name) + "</h1>" +
             '<p class="memorial-dates">' + esc(yearsText(p)) + "</p>" +
             '<p class="memorial-intro" lang="en">' + esc(p.intro) + "</p>" +
             '<dl class="memorial-facts">' + facts.map(function (f) {
               return "<div><dt>" + esc(f[0]) + ":</dt><dd" + (f[0] === t("m.alt") ? "" : ' lang="en"') + ">" + esc(f[1]) + "</dd></div>";
             }).join("") + "</dl>" +
+            (p.image ? '<p class="note photo-credit">' + esc(t("m.photo")) + ": " + (p.image.url
+              ? '<a href="' + esc(p.image.url) + '" target="_blank" rel="noopener noreferrer" lang="en">' + esc(p.image.credit) +
+                '</a><span class="visually-hidden"> ' + esc(t("tl.external")) + "</span>"
+              : '<span lang="en">' + esc(p.image.credit) + "</span>") + "</p>" : "") +
           "</div>" +
         "</div>" +
       "</div></section>" +
 
       '<section class="section"><div class="container">' +
-        (p.fictional ? '<div class="notice"><p>' + esc(t("m.fictional")) + "</p></div>" : "") +
+        (!p.fictional ? '<div class="notice"><p>' + esc(t("m.publicSource")) + "</p></div>" : "") +
         dataLangNote() +
         '<div class="memorial-layout">' +
           '<nav class="toc" aria-label="' + esc(t("m.contents")) + '">' +
@@ -1562,7 +1592,7 @@
                 '<p class="d">' + esc(t("statusDesc." + p.status)) + "</p></div>" +
               '<div><p class="k">' + esc(t("m.reviewed")) + '</p><p class="v"><time datetime="' + esc(p.lastReviewed) + '">' +
                 esc(formatDate(p.lastReviewed)) + "</time></p></div>" +
-              '<div><p class="k">' + esc(t("m.recordType")) + '</p><p class="v">' + esc(t("card.fictional")) + "</p></div>" +
+              '<div><p class="k">' + esc(t("m.recordType")) + '</p><p class="v">' + esc(t("card.publicSource")) + "</p></div>" +
             "</div>" +
             '<section class="m-section" id="who"><h2>' + esc(t("m.who")) + "</h2>" + paragraphs(p.whoTheyWere) + "</section>" +
             '<section class="m-section" id="story"><h2>' + esc(t("m.story")) + "</h2>" + paragraphs(p.story) + "</section>" +

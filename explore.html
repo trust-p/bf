@@ -30,7 +30,7 @@
         <form id="filters" class="filters" role="search" aria-label="Filter memorial profiles" data-i18n-attr="aria-label:explore.formLabel" novalidate>
           <div class="field field-wide">
             <label for="f-q" data-i18n="explore.search">Name or alternate spelling</label>
-            <input id="f-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="For example: Mukamana" data-i18n-attr="placeholder:explore.searchPh">
+            <input id="f-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="For example: Mihigo" data-i18n-attr="placeholder:explore.searchPh">
           </div>
           <div class="field field-year">
             <label for="f-from" data-i18n="explore.from">From year</label>
@@ -80,10 +80,17 @@
             </div>
           </div>
         </form>
-        <p class="note" data-i18n="explore.yearNote">“Year” means the year of death or, when a person is missing, the year they were last seen. Every profile shown is a fictional demonstration.</p>
+        <p class="note" data-i18n="explore.yearNote">“Year” means the year of death or, when a person is missing, the year they were last seen.</p>
 
         <p id="results-count" class="results-count" role="status" aria-live="polite"></p>
         <div id="results" class="card-grid"></div>
+
+        <aside class="external-archive" aria-labelledby="ext-title">
+          <h2 id="ext-title" data-i18n="ext.title">Search another archive</h2>
+          <p data-i18n="ext.text">Rwandan Lives Matter is a separate website with its own search. It is an independent advocacy initiative, not part of this project, and its views are its own.</p>
+          <p data-i18n="ext.warn">The Byampiriye Foundation has not verified its records, and a link is not an endorsement. Some pages describe real violence or contain allegations that may be disputed.</p>
+          <a class="btn btn-ghost" href="https://www.rwandanlivesmatter.site/" target="_blank" rel="noopener noreferrer"><span data-i18n="ext.button">Open Rwandan Lives Matter (new tab)</span> <span aria-hidden="true">↗</span></a>
+        </aside>
       </div>
     </section>
   </main>
