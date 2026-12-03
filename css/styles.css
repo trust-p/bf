@@ -490,8 +490,8 @@ strong { font-weight: 650; color: var(--ivory); }
 .status-missing    { color: var(--st-missing); }
 .status-unresolved { color: var(--st-unresolved); }
 .status-review     { color: var(--st-review); }
-.badge-fictional { color: var(--ivory-faint); }
-.badge-fictional::before { display: none; }
+.badge-source { color: var(--ivory-faint); }
+.badge-source::before { display: none; }
 .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 
 /* List view */
@@ -969,3 +969,22 @@ body { background: var(--bg); }
   transform: scale(1.14); /* crops the partial corner lettering */
 }
 @media (max-width: 520px) { .brand-mark { width: 38px; height: 38px; } }
+
+/* ---------- Link to an independent archive (Explore) ---------- */
+.external-archive {
+  margin-top: 48px;
+  padding: clamp(20px, 4vw, 32px);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--green-text);
+  border-radius: var(--radius);
+  background: rgba(14, 16, 20, .9);
+}
+.external-archive p { color: var(--ivory-muted); max-width: 760px; }
+
+/* ---------- Portrait photos ---------- */
+.portrait { overflow: hidden; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.photo-credit { margin: 14px 0 0; }
+.portrait-wide { width: 132px; border-radius: 14px; }
+.portrait-wide.portrait-lg { width: 300px; max-width: 100%; height: auto; aspect-ratio: 1930 / 1270; }
+.card-grid.is-list .portrait-wide { width: 64px; height: 44px; border-radius: 8px; }

@@ -3,11 +3,9 @@
  * A project of the Byampiriye Foundation
  *
  * EVERYTHING IN THIS FILE IS PUBLIC. Anyone can read it in a browser.
- * Only put a record here after review and after written family consent.
+ * The people below are REAL. Each record is summarised in our own words from
+ * cited public sources, and awaits review by the foundation.
  * Never put private testimony, contact details, or unconsented memories here.
- *
- * Every person below is a FICTIONAL DEMONSTRATION. None of them is a
- * historical person. They exist only to show how the archive works.
  *
  * Status codes:
  *   confirmed  = confirmed death
@@ -20,307 +18,331 @@
  */
 window.NFR_DATA = {
   meta: {
-    dataVersion: "demo-1",
-    lastUpdated: "2026-11-27",
+    dataVersion: "public-1",
+    lastUpdated: "2026-12-03",
     sourceLanguage: "en",
-    notice: "All people in this file are fictional demonstration records."
+    notice: "Real people, summarised from cited public sources; foundation review pending."
   },
 
   people: [
     {
-      slug: "aline-mukamana",
-      name: "Aline Mukamana (fictional)",
-      alternateNames: ["Alina Mukamana", "A. Mukamana"],
-      fictional: true,
-      born: 1962,
-      died: 1994,
-      lastSeen: null,
-      eventYear: 1994,
-      location: "Southern Province",
-      profession: "Primary school teacher",
-      status: "confirmed",
-      lastReviewed: "2026-10-14",
-      intro: "A primary school teacher remembered for her patience, her careful handwriting on the blackboard, and the songs she used to teach counting.",
-      whoTheyWere: [
-        "This is a fictional demonstration profile. Aline Mukamana is not a historical person. She was created to show how a memorial page in this archive is structured.",
-        "In this example, Aline taught the first three grades at a small hillside school. Former pupils (fictional) remember that she kept a tin of chalk for children who could not afford their own, and that she never raised her voice."
+      "slug": "kizito-mihigo",
+      "name": "Kizito Mihigo",
+      "image": {
+        "src": "images/people/kizito-mihigo.webp",
+        "alt": "Photo for Kizito Mihigo: a person in a grey suit playing an organ, eyes closed",
+        "credit": "Provided to the project for this page; photographer not known",
+        "wide": true
+      },
+      "alternateNames": [
+        "Mihigo Kizito"
       ],
-      story: [
-        "In the demonstration record, Aline grew up as the eldest of five children and trained as a teacher in the early 1980s. She returned to teach near her family home.",
-        "She died in 1994. Her family has chosen not to describe the circumstances on this page, and the archive respects that choice."
+      "born": null,
+      "died": 2020,
+      "lastSeen": null,
+      "eventYear": 2020,
+      "location": "Kigali",
+      "profession": "Singer",
+      "status": "confirmed",
+      "fictional": false,
+      "lastReviewed": "2026-12-03",
+      "intro": "A gospel singer and genocide survivor who died in police custody in Kigali in February 2020. How he died is disputed.",
+      "whoTheyWere": [
+        "Kizito Mihigo was a well-known Rwandan gospel singer and a survivor of the 1994 genocide against the Tutsi.",
+        "In March 2014 he released a song expressing compassion for victims of the genocide and for others who had died."
       ],
-      known: {
-        documented: [
-          "Demonstration: a school staff register (fictional) lists her as a teacher from 1984.",
-          "Demonstration: a civil death record (fictional) records her death in 1994."
+      "story": [
+        "He was detained in April 2014 and sentenced in February 2015 to 10 years in prison on charges that included conspiracy against the government. He was released after a presidential pardon in September 2018.",
+        "He was detained again near the border with Burundi on 13 February 2020. On 17 February, police announced that he had been found dead in a cell at Remera Police Station. Authorities said it was suicide. Human Rights Watch and Amnesty International called for an independent investigation."
+      ],
+      "known": {
+        "documented": [
+          "His death in custody was announced by the Rwanda National Police on 17 February 2020.",
+          "The High Court in Kigali sentenced him to 10 years in prison in February 2015; he was released in September 2018 after a presidential pardon."
         ],
-        family: [
-          "Her younger brother (fictional) states that she was the first person in the family to finish teacher training."
+        "family": [],
+        "eyewitness": [
+          "Mihigo told Human Rights Watch that he had been beaten and forced to confess in 2014. This is his own account, as reported by that organisation."
         ],
-        eyewitness: [
-          "A former colleague (fictional) recalls working beside her at the school until early 1994."
+        "allegations": [
+          "Authorities accused him in 2020 of trying to cross the border illegally, joining “terrorist groups”, and corruption. He died before trial.",
+          "Authorities said he died by suicide. Human Rights Watch describes the death as suspicious. Responsibility is disputed, and this page draws no conclusion."
         ],
-        allegations: [],
-        unresolved: [
-          "The exact date of her death has not been independently established."
+        "unresolved": [
+          "The circumstances of his death have not been established by an independent investigation, according to Human Rights Watch."
         ]
       },
-      sources: [
-        { type: "Administrative record", title: "School staff register (fictional)", date: "1984", note: "Demonstration source. No real document exists." },
-        { type: "Civil record", title: "Death record (fictional)", date: "1994", note: "Demonstration source. No real document exists." },
-        { type: "Family testimony", title: "Interview with her brother (fictional)", date: "2026", note: "Demonstration source." }
+      "sources": [
+        {
+          "type": "Human rights organisation",
+          "title": "Human Rights Watch, “Rwanda: Ensure Justice Over Kizito Mihigo Death”",
+          "date": "2020-02-20",
+          "url": "https://www.hrw.org/news/2020/02/20/rwanda-ensure-justice-over-kizito-mihigo-death"
+        },
+        {
+          "type": "Human rights organisation",
+          "title": "Amnesty International, statement on the death of Kizito Mihigo",
+          "date": "2020-02",
+          "url": "https://www.amnesty.org/en/latest/news/2020/02/rwanda-shocking-death-of-gospel-singer-in-custody-must-be-effectively-investigated/"
+        },
+        {
+          "type": "Human rights organisation",
+          "title": "Human Rights Watch, “Still No Answers 2 Years After Rwanda Singer Found Dead”",
+          "date": "2022-02-18",
+          "url": "https://www.hrw.org/news/2022/02/18/still-no-answers-2-years-after-rwanda-singer-found-dead"
+        },
+        {
+          "type": "Advocacy website",
+          "title": "Rwandan Lives Matter (independent advocacy website), record 325",
+          "date": "read 2026-12-03",
+          "url": "https://www.rwandanlivesmatter.site/victim/325",
+          "note": "Starting point only. Its wording and conclusions are not adopted here."
+        }
       ],
-      timeline: [
-        { year: 1962, text: "Born (fictional record)." },
-        { year: 1984, text: "Begins teaching at a primary school." },
-        { year: 1994, text: "Dies. Recorded in a civil death record (fictional)." }
+      "timeline": [
+        {
+          "year": 2014,
+          "text": "Detained in April."
+        },
+        {
+          "year": 2015,
+          "text": "Sentenced to 10 years in prison."
+        },
+        {
+          "year": 2018,
+          "text": "Released after a presidential pardon."
+        },
+        {
+          "year": 2020,
+          "text": "Detained on 13 February; death in custody announced on 17 February."
+        }
       ]
     },
-
     {
-      slug: "joseph-mugabo",
-      name: "Joseph Mugabo (fictional)",
-      alternateNames: ["Yozefu Mugabo", "Josef Mugabo"],
-      fictional: true,
-      born: 1955,
-      died: 1994,
-      lastSeen: null,
-      eventYear: 1994,
-      location: "Kigali",
-      profession: "Bookkeeper and choir director",
-      status: "reported",
-      lastReviewed: "2026-09-30",
-      intro: "A bookkeeper by profession and a choir director by vocation, remembered for the hymns he arranged for four voices.",
-      whoTheyWere: [
-        "This is a fictional demonstration profile. Joseph Mugabo is not a historical person.",
-        "In this example, Joseph kept the accounts for a small cooperative during the week and led a parish choir on Sundays. He wrote his arrangements by hand in a blue notebook."
+      "slug": "joshua-tuyishime-jay-polly",
+      "name": "Joshua Tuyishime (Jay Polly)",
+      "image": {
+        "src": "images/people/joshua-tuyishime.webp",
+        "credit": "The New Times",
+        "position": "28% 20%"
+      },
+      "alternateNames": [
+        "Jay Polly",
+        "Tuyishime Joshua"
       ],
-      story: [
-        "In the demonstration record, relatives report that Joseph died in 1994. No death record has been located, so this archive lists his death as reported rather than confirmed.",
-        "His daughter (fictional) still keeps the blue notebook."
+      "born": null,
+      "died": 2021,
+      "lastSeen": null,
+      "eventYear": 2021,
+      "location": "Kigali",
+      "profession": "Rapper",
+      "status": "confirmed",
+      "fictional": false,
+      "lastReviewed": "2026-12-03",
+      "intro": "A popular rapper known as Jay Polly, who died at the age of 33 in September 2021 while in detention.",
+      "whoTheyWere": [
+        "Joshua Tuyishime, known as Jay Polly, was a popular Rwandan rapper. After his death, one tribute quoted by AFP called him a “cultural icon”."
       ],
-      known: {
-        documented: [
-          "Demonstration: a cooperative membership list (fictional) names him as bookkeeper in 1990."
+      "story": [
+        "He was arrested at his home in April 2021 and held on drug charges, which he denied. He was awaiting trial.",
+        "On 2 September 2021 he was taken to Muhima hospital in Kigali, where he died. Media reported that forensic results attributed the death to methanol intoxication."
+      ],
+      "known": {
+        "documented": [
+          "The director of Muhima hospital told AFP that he arrived unresponsive and died shortly afterwards.",
+          "The New Times reported that Rwanda Forensic Laboratory results found methanol intoxication."
         ],
-        family: [
-          "His daughter (fictional) reports that he died in 1994.",
-          "His sister (fictional) gives the same year."
+        "family": [],
+        "eyewitness": [],
+        "allegations": [
+          "Police said he had been found with marijuana and false Covid certificates at a party. He denied the charges and died before trial.",
+          "Authorities said that he and other detainees drank a mixture containing methanol. The linked advocacy website lists the case as an assassination; this archive found no source establishing that."
         ],
-        eyewitness: [],
-        allegations: [],
-        unresolved: [
-          "No civil record of his death has been found.",
-          "The place of his death has not been established."
+        "unresolved": [
+          "How the drink was made available in the prison was not established in the sources reviewed."
         ]
       },
-      sources: [
-        { type: "Administrative record", title: "Cooperative membership list (fictional)", date: "1990", note: "Demonstration source. No real document exists." },
-        { type: "Family testimony", title: "Statements by his daughter and sister (fictional)", date: "2026", note: "Demonstration source." }
+      "sources": [
+        {
+          "type": "News report",
+          "title": "VOA / AFP, “Popular Rwandan Rapper Dies in Custody”",
+          "date": "2021-09",
+          "url": "https://www.voanews.com/a/africa_popular-rwandan-rapper-dies-custody/6219133.html"
+        },
+        {
+          "type": "News report",
+          "title": "The New Times, “Jay Polly died of methanol intoxication – medical report”",
+          "date": "2021",
+          "url": "https://www.newtimes.co.rw/article/189101/News/jay-polly-died-of-methanol-intoxication-a-medical-report",
+          "note": "Consulted through search extracts; the full article still needs to be checked."
+        },
+        {
+          "type": "Advocacy website",
+          "title": "Rwandan Lives Matter (independent advocacy website), record 575",
+          "date": "read 2026-12-03",
+          "url": "https://www.rwandanlivesmatter.site/victim/575",
+          "note": "Starting point only. Its wording and conclusions are not adopted here."
+        }
       ],
-      timeline: [
-        { year: 1955, text: "Born (fictional record)." },
-        { year: 1990, text: "Listed as bookkeeper of a cooperative." },
-        { year: 1994, text: "Reported by relatives to have died. Not independently confirmed." }
+      "timeline": [
+        {
+          "year": 2021,
+          "text": "Arrested in April; died in September while in detention."
+        }
       ]
     },
-
     {
-      slug: "emmanuel-habimana",
-      name: "Emmanuel Habimana (fictional)",
-      alternateNames: ["Emanuel Habimana", "Emmanuel Habimanna"],
-      fictional: true,
-      born: 1958,
-      died: null,
-      lastSeen: 1997,
-      eventYear: 1997,
-      location: "Western Province",
-      profession: "Carpenter",
-      status: "missing",
-      lastReviewed: "2026-11-02",
-      intro: "A carpenter whose tables and benches are still used in his family's home. He was last seen in 1997.",
-      whoTheyWere: [
-        "This is a fictional demonstration profile. Emmanuel Habimana is not a historical person.",
-        "In this example, Emmanuel ran a small workshop and trained two apprentices. Neighbours (fictional) remember him as a quiet man who repaired things for free when people could not pay."
+      "slug": "aimable-karasira-uzaramba",
+      "name": "Aimable Karasira Uzaramba",
+      "image": {
+        "src": "images/people/aimable-karasira-uzaramba.jpg",
+        "credit": "Eric Bagiruwubusa / Voice of America, 2023, cropped (public domain), via Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Aimable_Uzaramba_(cropped).jpg"
+      },
+      "alternateNames": [
+        "Karasira Aimable",
+        "Aimable Karasira"
       ],
-      story: [
-        "In the demonstration record, Emmanuel left his workshop one afternoon in 1997 and did not return home. His family has searched for information ever since.",
-        "His fate is unknown. This page does not state or suggest what happened to him."
+      "born": null,
+      "died": 2026,
+      "lastSeen": null,
+      "eventYear": 2026,
+      "location": "Kigali",
+      "profession": "Former university lecturer and YouTube commentator",
+      "status": "confirmed",
+      "fictional": false,
+      "lastReviewed": "2026-12-03",
+      "intro": "A former university lecturer and commentator who died in custody in May 2026, on the day he was due to be released. The circumstances are disputed.",
+      "whoTheyWere": [
+        "Aimable Karasira Uzaramba was a former university lecturer who published commentary on his YouTube channel, Ukuri Mbona. He spoke publicly about relatives he had lost."
       ],
-      known: {
-        documented: [
-          "Demonstration: a local trade licence (fictional) confirms that he operated a workshop in 1996."
+      "story": [
+        "He was arrested in May 2021. In September 2025 he was sentenced to five years in prison for inciting divisions and acquitted of other charges, including genocide denial and justification. The prosecution had appealed.",
+        "He was due to be released on 6 May 2026. The Rwanda Correctional Service said he died in hospital after an overdose of prescribed medication. Human Rights Watch and the Committee to Protect Journalists called for an independent investigation."
+      ],
+      "known": {
+        "documented": [
+          "The Rwanda Correctional Service announced that he died at Nyarugenge hospital in Kigali.",
+          "He was sentenced to five years in prison in September 2025; he was acquitted of the other charges, and an appeal by the prosecution was pending when he died."
         ],
-        family: [
-          "His wife (fictional) states that he did not return home on the evening he was last seen."
+        "family": [],
+        "eyewitness": [
+          "He told a court in May 2022 that he had been beaten and deprived of sleep in prison. This is his own account, as reported by Human Rights Watch."
         ],
-        eyewitness: [
-          "An apprentice (fictional) states that he saw Emmanuel leave the workshop that afternoon."
+        "allegations": [
+          "The correctional service attributed his death to an overdose. Human Rights Watch questioned the circumstances. Responsibility is disputed, and this page draws no conclusion.",
+          "He publicly accused ruling-party soldiers of killing relatives. This page does not assess that claim."
         ],
-        allegations: [
-          "Demonstration: one account (fictional) alleges that he was taken away by unidentified people. This allegation has not been verified, and this page does not identify any person or group."
-        ],
-        unresolved: [
-          "Where he went after leaving the workshop.",
-          "Whether he is alive."
+        "unresolved": [
+          "The correctional service said it was awaiting a post-mortem report; the result was not found in the sources reviewed."
         ]
       },
-      sources: [
-        { type: "Administrative record", title: "Trade licence (fictional)", date: "1996", note: "Demonstration source. No real document exists." },
-        { type: "Eyewitness account", title: "Statement by a former apprentice (fictional)", date: "2026", note: "Demonstration source." },
-        { type: "Family testimony", title: "Statement by his wife (fictional)", date: "2026", note: "Demonstration source." }
+      "sources": [
+        {
+          "type": "Human rights organisation",
+          "title": "Human Rights Watch, “Rwanda: Critic Dies in Prison on Release Day”",
+          "date": "2026-05-08",
+          "url": "https://www.hrw.org/news/2026/05/08/rwanda-critic-dies-in-prison-on-release-day"
+        },
+        {
+          "type": "Press freedom organisation",
+          "title": "Committee to Protect Journalists, report on the death of Aimable Karasira Uzaramba",
+          "date": "2026-05-08",
+          "url": "https://cpj.org/2026/05/rwandan-youtuber-dies-of-alleged-overdose-on-day-of-release-from-prison/"
+        },
+        {
+          "type": "Advocacy website",
+          "title": "Rwandan Lives Matter (independent advocacy website), record 581",
+          "date": "read 2026-12-03",
+          "url": "https://www.rwandanlivesmatter.site/victim/581",
+          "note": "Starting point only. When read, this record did not mention his death."
+        }
       ],
-      timeline: [
-        { year: 1958, text: "Born (fictional record)." },
-        { year: 1996, text: "Holds a trade licence for his workshop." },
-        { year: 1997, text: "Last seen leaving his workshop." }
+      "timeline": [
+        {
+          "year": 2021,
+          "text": "Arrested in May."
+        },
+        {
+          "year": 2025,
+          "text": "Sentenced to five years in prison in September."
+        },
+        {
+          "year": 2026,
+          "text": "Died in May, on the day of his scheduled release."
+        }
       ]
     },
-
     {
-      slug: "augustin-kamanzi",
-      name: "Augustin Kamanzi (fictional)",
-      alternateNames: ["Agustin Kamanzi", "Augustine Kamanzi"],
-      fictional: true,
-      born: 1931,
-      died: null,
-      lastSeen: 1973,
-      eventYear: 1973,
-      location: "Northern Province",
-      profession: "Farmer and beekeeper",
-      status: "unresolved",
-      lastReviewed: "2026-08-21",
-      intro: "A farmer and beekeeper who travelled to market one morning and whose fate has never been resolved.",
-      whoTheyWere: [
-        "This is a fictional demonstration profile. Augustin Kamanzi is not a historical person.",
-        "In this example, Augustin kept bees at the edge of his banana grove and was known for the honey he shared at family celebrations."
+      "slug": "onesphore-byampiliye",
+      "name": "Onesphore Byampiliye",
+      "image": {
+        "src": "images/people/onesphore-byampiliye.webp",
+        "alt": "Two people standing side by side in front of a leafy hedge",
+        "credit": "Provided to the project for this page; photographer not known",
+        "wide": true
+      },
+      "alternateNames": [
+        "Onesphore Byampiriye"
       ],
-      story: [
-        "In the demonstration record, Augustin set out for a regional market in 1973. Relatives (fictional) have conflicting memories about whether he reached it.",
-        "Because the accounts disagree and no record has been found, the archive lists his case as unresolved."
+      "born": null,
+      "died": null,
+      "lastSeen": 1998,
+      "eventYear": 1998,
+      "location": "Rubavu, Gisenyi",
+      "profession": "Businessman",
+      "status": "missing",
+      "fictional": false,
+      "lastReviewed": "2026-12-03",
+      "intro": "A businessman from Gisenyi préfecture who was reportedly led away from his home in June 1998. His fate is not established in the sources reviewed.",
+      "whoTheyWere": [
+        "Onesphore Byampiliye was a businessman who lived in Rugerero secteur, Rubavu commune, Gisenyi préfecture."
       ],
-      known: {
-        documented: [],
-        family: [
-          "His granddaughter (fictional) was told by her mother that he left for the market in 1973.",
-          "A nephew (fictional) remembers a different month of the same year."
+      "story": [
+        "Amnesty International reported in July 1998 that he had left for Kigali in April and had recently returned home when he was led away on 29 June. It reported that his wife, Immaculée Twagiramariya, was killed the same day.",
+        "Amnesty International said it knew of no particular reason why the family had been targeted."
+      ],
+      "known": {
+        "documented": [
+          "Amnesty International issued Urgent Action 189/98 (AFR 47/27/98) about him on 3 July 1998. This documents that the appeal was made; it does not independently confirm the events."
         ],
-        eyewitness: [],
-        allegations: [],
-        unresolved: [
-          "Whether he reached the market.",
-          "The month in which he was last seen.",
-          "Whether any record of him exists after 1973."
+        "family": [],
+        "eyewitness": [],
+        "allegations": [
+          "Amnesty International received reports that soldiers of the Rwandese Patriotic Army (RPA) led him away and killed his wife. This page does not name any individual and cannot confirm responsibility.",
+          "Amnesty International reported that he had earlier been threatened and beaten by RPA soldiers."
+        ],
+        "unresolved": [
+          "What happened to him after June 1998.",
+          "The exact date: Amnesty International gives 29 June for both events; Rwandan Lives Matter gives 28 June for him and the following day for his wife."
         ]
       },
-      sources: [
-        { type: "Family testimony", title: "Statements by his granddaughter and nephew (fictional)", date: "2026", note: "Demonstration source. The accounts differ." }
+      "sources": [
+        {
+          "type": "Human rights organisation",
+          "title": "Amnesty International, Urgent Action 189/98, AFR 47/27/98",
+          "date": "1998-07-03",
+          "url": "https://www.amnesty.org/en/documents/afr47/027/1998/en/"
+        },
+        {
+          "type": "Advocacy website",
+          "title": "Rwandan Lives Matter (independent advocacy website), record 244",
+          "date": "read 2026-12-03",
+          "url": "https://www.rwandanlivesmatter.site/victim/244",
+          "note": "Starting point only. Its wording and conclusions are not adopted here."
+        }
       ],
-      timeline: [
-        { year: 1931, text: "Born (fictional record)." },
-        { year: 1973, text: "Last seen setting out for a regional market." }
-      ]
-    },
-
-    {
-      slug: "esperance-nyiraneza",
-      name: "Espérance Nyiraneza (fictional)",
-      alternateNames: ["Esperance Nyiraneza", "Esperansi Nyiraneza"],
-      fictional: true,
-      born: 1983,
-      died: null,
-      lastSeen: 2001,
-      eventYear: 2001,
-      location: "Eastern Province",
-      profession: "Secondary school student",
-      status: "review",
-      lastReviewed: "2026-11-20",
-      intro: "A secondary school student who wanted to become a nurse. Her record was recently submitted and is still being reviewed.",
-      whoTheyWere: [
-        "This is a fictional demonstration profile. Espérance Nyiraneza is not a historical person.",
-        "In this example, Espérance was a strong student in biology who helped her younger cousins with their homework every evening."
-      ],
-      story: [
-        "In the demonstration record, a cousin (fictional) submitted this profile. Some details have not yet been checked, so the archive marks it as under review.",
-        "Information on this page may change once the review is complete."
-      ],
-      known: {
-        documented: [],
-        family: [
-          "Her cousin (fictional) states that she was last seen in 2001."
-        ],
-        eyewitness: [],
-        allegations: [],
-        unresolved: [
-          "All details on this page are awaiting review."
-        ]
-      },
-      sources: [
-        { type: "Family testimony", title: "Submission by her cousin (fictional)", date: "2026", note: "Demonstration source. Review in progress." }
-      ],
-      timeline: [
-        { year: 1983, text: "Born (fictional record)." },
-        { year: 2001, text: "Last seen, according to a family submission under review." }
+      "timeline": [
+        {
+          "year": 1998,
+          "text": "Reportedly led away from his home on 28 or 29 June. Sources differ."
+        }
       ]
     }
   ],
 
-  /*
-   * Family memories. Only memories with consented: true are ever displayed.
-   * In a real deployment, an unconsented memory must NEVER be placed in this
-   * public file. The single consented:false entry below is a placeholder that
-   * exists only to demonstrate that the filter works; it contains no testimony.
-   */
-  memories: [
-    {
-      id: "mem-001",
-      personSlug: "aline-mukamana",
-      consented: true,
-      consentRecorded: "2026-09-12",
-      author: "Her nephew (fictional)",
-      text: "She taught me to write my name. When I write it today, I still hear her telling me to slow down and make each letter count."
-    },
-    {
-      id: "mem-002",
-      personSlug: "joseph-mugabo",
-      consented: true,
-      consentRecorded: "2026-09-18",
-      author: "His daughter (fictional)",
-      text: "Every Sunday he hummed the alto part to me so I would not get lost. I sing it to my own children now."
-    },
-    {
-      id: "mem-003",
-      personSlug: "emmanuel-habimana",
-      consented: true,
-      consentRecorded: "2026-10-03",
-      author: "His son (fictional)",
-      text: "The bench by our door is one he made. We still sit on it in the evening, and we still leave a space at the end."
-    },
-    {
-      id: "mem-004",
-      personSlug: "augustin-kamanzi",
-      consented: true,
-      consentRecorded: "2026-08-15",
-      author: "His granddaughter (fictional)",
-      text: "I never met him, but my mother kept one of his honey jars on the shelf. She said that was how we would remember to ask about him."
-    },
-    {
-      id: "mem-005",
-      personSlug: "esperance-nyiraneza",
-      consented: false,
-      consentRecorded: null,
-      author: "[withheld]",
-      text: "[Placeholder only. This entry demonstrates a memory without consent. It is never displayed.]"
-    },
-    {
-      id: "mem-006",
-      personSlug: "joseph-mugabo",
-      consented: true,
-      consentRecorded: "2026-10-22",
-      author: "A former choir member (fictional)",
-      text: "He would stop the whole choir for one wrong note, then laugh and say the note was only lost, not gone."
-    }
-  ],
+  /* Family memories: add only with written consent, and set consented: true. */
+  memories: [],
 
   /*
    * Historical timeline. Few, neutral, dated, cited to well-known public sources.
