@@ -54,6 +54,12 @@
     "nav.voices": "Family Voices",
     "nav.youth": "Stories for the Next Generation",
     "nav.about": "About the Project",
+    "nav.team": "Leadership Committee",
+    "navShort.team": "Leadership",
+    "team.eyebrow": "Byampiriye Foundation",
+    "team.lead": "The people who guide the foundation's work for peace, reconciliation and solidarity.",
+    "team.empty": "Members of the Leadership Committee will be listed here soon.",
+    "team.gallery": "Photos",
     "nav.method": "Our Methodology",
     "nav.contact": "Contact",
     "nav.privacy": "Privacy Policy",
@@ -191,6 +197,12 @@
     "nav.voices": "Voix des familles",
     "nav.youth": "Des histoires pour la prochaine génération",
     "nav.about": "À propos du projet",
+    "nav.team": "Comité de direction",
+    "navShort.team": "Direction",
+    "team.eyebrow": "Fondation Byampiriye",
+    "team.lead": "Les personnes qui orientent l'action de la fondation pour la paix, la réconciliation et la solidarité.",
+    "team.empty": "Les membres du comité de direction seront bientôt présentés ici.",
+    "team.gallery": "Photos",
     "nav.method": "Notre méthodologie",
     "nav.contact": "Contact",
     "nav.privacy": "Politique de confidentialité",
@@ -501,6 +513,35 @@
     "about.not1": "Ce n'est pas un tribunal. Elle ne décide pas qui est responsable d'un décès ou d'une disparition.",
     "about.not2": "Ce n'est pas un recensement. Ses chiffres ne décrivent que les dossiers de cette archive.",
     "about.not3": "Elle ne décerne pas de titres. Nous n'appelons pas quelqu'un un héros simplement parce qu'un proche a écrit à son sujet.",
+    "about.fTitle": "Fondation Byampiriye : valeurs et objectifs",
+    "about.fIntroT": "1. Introduction",
+    "about.fIntro1": "La Fondation Byampiriye est une organisation qui vise à contribuer à la construction d'une paix durable, à promouvoir la réconciliation et à renforcer la solidarité entre les populations de la région des Grands Lacs.",
+    "about.fIntro2": "À travers des actions humanitaires et de partenariat, la Fondation entend soutenir les femmes, les enfants et les réfugiés, afin qu'ils jouissent davantage de leurs droits et de leur dignité et aient la possibilité de participer au développement de leurs familles et de la communauté tout entière.",
+    "about.fValT": "2. Valeurs et principes",
+    "about.fValLead": "La Fondation Byampiriye s'appuie sur les valeurs suivantes :",
+    "about.v1t": "Paix :",
+    "about.v1": "Œuvrer pour la coexistence pacifique et la résolution des conflits par le dialogue.",
+    "about.v2t": "Réconciliation :",
+    "about.v2": "Encourager les personnes à se réconcilier, à retrouver la confiance et à construire ensemble l'avenir.",
+    "about.v3t": "Humanité :",
+    "about.v3": "Respecter la valeur de chaque personne et lutter contre la discrimination et l'injustice.",
+    "about.v4t": "Solidarité :",
+    "about.v4": "Rassembler les personnes et les organisations pour qu'elles agissent ensemble en faveur du développement.",
+    "about.v5t": "Justice et égalité :",
+    "about.v5": "Défendre les droits des femmes, des enfants et des réfugiés.",
+    "about.fObjT": "3. Objectifs",
+    "about.fObjLead": "La Fondation Byampiriye vise à :",
+    "about.o1": "Promouvoir la paix, la réconciliation et la solidarité dans la région des Grands Lacs.",
+    "about.o2": "Soutenir les femmes afin qu'elles participent à la construction de la paix et au développement de leurs familles.",
+    "about.o3": "Protéger les droits des enfants et promouvoir leur bien-être.",
+    "about.o4": "Aider les réfugiés et les autres personnes en difficulté à retrouver confiance, à devenir autonomes et à reprendre une vie normale.",
+    "about.o5": "Collaborer avec diverses organisations et partenaires pour mener des actions humanitaires, de réconciliation et de développement durable.",
+    "about.fVisT": "4. Vision",
+    "about.fVis": "Une région des Grands Lacs marquée par une paix durable, la réconciliation, la justice et la solidarité, où chaque personne vit dans la dignité et l'espoir en l'avenir.",
+    "about.fMisT": "5. Mission",
+    "about.fMis": "Rassembler les personnes, les organisations et les partenaires pour promouvoir la paix, la réconciliation et la solidarité, en mettant l'accent sur la protection et l'autonomisation des femmes, des enfants et des réfugiés.",
+    "about.fEndT": "6. Conclusion",
+    "about.fEnd": "Fondation Byampiriye : ensemble, construisons la paix, œuvrons pour la réconciliation et promouvons l'humanité.",
     "about.stageTitle": "Étape actuelle",
     "about.stage1": "Ceci est une première version statique. Ses dossiers concernent des personnes réelles, sont résumés à partir de sources publiques et attendent l'examen de la fondation. Aucun témoignage familial privé n'a été publié.",
     "about.stage2": "Comme le site n'a pas de serveur, il ne peut pas recevoir de contributions. Les familles qui souhaitent partager une histoire peuvent préparer un brouillon dans leur propre navigateur et écrire plus tard à la fondation.",
@@ -531,8 +572,8 @@
     "contact.eyebrow": "Nous écrire",
     "contact.title": "Contact",
     "contact.lead": "Ce site ne peut pas recevoir de messages. Voici comment une famille peut écrire à la Byampiriye Foundation.",
-    "contact.placeholderLabel": "Espace réservé — adresse de contact pas encore fournie",
-    "contact.placeholderNote": "La fondation publiera ici son adresse postale ou électronique officielle. En attendant, n'envoyez aucune information personnelle à une adresse trouvée ailleurs qui prétendrait représenter ce projet.",
+    "contact.placeholderLabel": "Adresse électronique officielle",
+    "contact.placeholderNote": "Écrivez à cette adresse pour poser une question, partager une histoire ou demander une correction ou un retrait. N'envoyez aucune information personnelle à une autre adresse qui prétendrait représenter ce projet.",
     "contact.howTitle": "Comment écrire à la fondation",
     "contact.how1": "Préparez l'histoire sur la page Partager une histoire, ou sur papier.",
     "contact.how2": "Téléchargez ou imprimez votre brouillon et conservez son numéro de référence.",
@@ -588,7 +629,7 @@
     /* Corrections */
     "corr.title": "Corrections et demandes de retrait",
     "corr.lead": "Si quelque chose sur ce site est faux, incomplet ou ne devrait pas être public, nous voulons le savoir.",
-    "corr.placeholderNote": "Ce site ne peut pas recevoir directement de demandes. Dès que la fondation aura publié ici son adresse officielle, veuillez lui écrire.",
+    "corr.placeholderNote": "Ce site ne peut pas recevoir directement de demandes. Veuillez envoyer votre demande par courriel à l'adresse ci-dessus.",
     "corr.whoTitle": "Qui peut faire une demande",
     "corr.who1": "Toute personne peut signaler une erreur factuelle. Les demandes de retrait d'une page, d'un souvenir ou d'un nom doivent venir de la personne concernée, d'un proche parent ou de la personne qui a partagé l'information.",
     "corr.includeTitle": "Ce qu'il faut indiquer",
@@ -623,6 +664,12 @@
     "nav.voices": "Amajwi y'imiryango",
     "nav.youth": "Inkuru z'igisekuru kizaza",
     "nav.about": "Ibyerekeye umushinga",
+    "nav.team": "Komite Nyobozi",
+    "navShort.team": "Ubuyobozi",
+    "team.eyebrow": "Fondation Byampiriye",
+    "team.lead": "Abantu bayobora ibikorwa bya fondasiyo bigamije amahoro, ubwiyunge n'ubufatanye.",
+    "team.empty": "Abagize Komite Nyobozi bazagaragazwa hano vuba.",
+    "team.gallery": "Amafoto",
     "nav.method": "Uburyo dukoramo",
     "nav.contact": "Twandikire",
     "nav.privacy": "Politiki y'ibanga",
@@ -933,6 +980,35 @@
     "about.not1": "Si urukiko. Ntibugena uwagize uruhare mu rupfu cyangwa mu ibura ry'umuntu.",
     "about.not2": "Si ibarura. Imibare yabwo ivuga gusa inyandiko ziri muri ubu bubiko.",
     "about.not3": "Ntibutanga amazina y'icyubahiro. Ntitwita umuntu intwari kubera gusa ko uwo mu muryango we yamwanditseho.",
+    "about.fTitle": "Fondation Byampiriye: Imigabo n'Imigambi",
+    "about.fIntroT": "1. Intangiriro",
+    "about.fIntro1": "Fondation Byampiriye ni umuryango ugamije kugira uruhare mu kubaka amahoro arambye, guteza imbere ubwiyunge no gushimangira ubufatanye hagati y'abaturage bo mu Karere k'Ibiyaga Bigari.",
+    "about.fIntro2": "Binyuze mu bikorwa by'ubumuntu n'ubufatanye, Fondation igamije gushyigikira abagore, abana n'impunzi, kugira ngo barusheho kubona uburenganzira bwabo, icyubahiro n'amahirwe yo kugira uruhare mu iterambere ry'imiryango yabo n'iry'umuryango mugari.",
+    "about.fValT": "2. Imigabo",
+    "about.fValLead": "Fondation Byampiriye igamije kugendera ku ndangagaciro zikurikira:",
+    "about.v1t": "Amahoro:",
+    "about.v1": "Guharanira kubana mu mahoro no gukemura amakimbirane binyuze mu biganiro.",
+    "about.v2t": "Ubwiyunge:",
+    "about.v2": "Gushishikariza abantu kwiyunga, gusubirana icyizere no kubaka ejo hazaza hamwe.",
+    "about.v3t": "Ubumuntu:",
+    "about.v3": "Kubaha agaciro ka buri muntu no kurwanya ivangura n'akarengane.",
+    "about.v4t": "Ubufatanye:",
+    "about.v4": "Guhuza abantu n'imiryango kugira ngo bafatanye mu bikorwa by'iterambere.",
+    "about.v5t": "Ubutabera n'uburinganire:",
+    "about.v5": "Gushyigikira uburenganzira bw'abagore, abana n'impunzi.",
+    "about.fObjT": "3. Imigambi",
+    "about.fObjLead": "Fondation Byampiriye igamije:",
+    "about.o1": "Guteza imbere amahoro, ubwiyunge n'ubufatanye mu Karere k'Ibiyaga Bigari.",
+    "about.o2": "Gushyigikira abagore kugira ngo bagire uruhare mu kubaka amahoro no guteza imbere imiryango yabo.",
+    "about.o3": "Kurengera uburenganzira bw'abana no guteza imbere imibereho yabo myiza.",
+    "about.o4": "Gufasha impunzi n'abandi bantu bahuye n'ibibazo kwimakaza icyizere, kwigira no gusubira mu buzima busanzwe.",
+    "about.o5": "Gukorana n'imiryango itandukanye n'abafatanyabikorwa mu gushyira mu bikorwa ibikorwa by'ubumuntu, ubwiyunge n'iterambere rirambye.",
+    "about.fVisT": "4. Icyerekezo",
+    "about.fVis": "Kubona akarere k'Ibiyaga Bigari karangwamo amahoro arambye, ubwiyunge, ubutabera n'ubufatanye, aho buri muntu abaho afite icyubahiro n'icyizere cy'ejo hazaza.",
+    "about.fMisT": "5. Inshingano",
+    "about.fMis": "Guhuza abantu, imiryango n'abafatanyabikorwa mu guteza imbere amahoro, ubwiyunge n'ubufatanye, hibandwa ku kurengera no guteza imbere abagore, abana n'impunzi.",
+    "about.fEndT": "6. Umusozo",
+    "about.fEnd": "Fondation Byampiriye: Dufatanyije kubaka amahoro, duharanira ubwiyunge, duteza imbere ubumuntu.",
     "about.stageTitle": "Aho tugeze",
     "about.stage1": "Iyi ni verisiyo ya mbere. Inyandiko zirimo ni iz'abantu babayeho koko, zavuye mu nkomoko rusange kandi zitegereje gusuzumwa na fondasiyo. Nta buhamya bwite bw'umuryango bwatangajwe.",
     "about.stage2": "Kubera ko urubuga rudafite seriveri, ntirushobora kwakira inkuru. Imiryango yifuza gusangiza inkuru ishobora gutegura inyandiko y'agateganyo muri mushakisha yayo, hanyuma ikazandikira fondasiyo nyuma.",
@@ -963,8 +1039,8 @@
     "contact.eyebrow": "Twandikire",
     "contact.title": "Twandikire",
     "contact.lead": "Uru rubuga ntirushobora kwakira ubutumwa. Dore uko umuryango ushobora kwandikira Byampiriye Foundation.",
-    "contact.placeholderLabel": "Umwanya w'agateganyo — aderesi ntiratangwa",
-    "contact.placeholderNote": "Fondasiyo izashyira hano aderesi yayo yemewe y'iposita cyangwa imeyili. Kugeza icyo gihe, ntukohereze amakuru yawe bwite kuri aderesi wabonye ahandi yiyitirira uyu mushinga.",
+    "contact.placeholderLabel": "Imeyili yemewe",
+    "contact.placeholderNote": "Andikira iyi aderesi ufite ikibazo, ushaka gusangiza inkuru, cyangwa usaba ko hakosorwa cyangwa hakurwaho ikintu. Ntukohereze amakuru yawe bwite ku yindi aderesi iyo ari yo yose yiyitirira uyu mushinga.",
     "contact.howTitle": "Uko wakwandikira fondasiyo",
     "contact.how1": "Tegura inkuru kuri paji ya Sangiza inkuru, cyangwa ku rupapuro.",
     "contact.how2": "Kuramo cyangwa ucape inyandiko yawe, kandi ubike nimero yayo y'indango.",
@@ -1020,7 +1096,7 @@
     /* Corrections */
     "corr.title": "Gusaba gukosora cyangwa gukuraho",
     "corr.lead": "Niba hari ikintu kuri uru rubuga kitari ukuri, kituzuye, cyangwa kitagombye kuba rusange, turashaka kubimenya.",
-    "corr.placeholderNote": "Uru rubuga ntirushobora kwakira ubusabe ubwabwo. Fondasiyo nimara gushyira hano aderesi yayo yemewe, uzayandikire.",
+    "corr.placeholderNote": "Uru rubuga ntirushobora kwakira ubusabe ubwabwo. Ohereza ubusabe bwawe kuri imeyili iri haruguru.",
     "corr.whoTitle": "Ushobora gusaba",
     "corr.who1": "Umuntu wese ashobora kumenyesha ikosa. Ubusabe bwo gukuraho paji, icyibukwa cyangwa izina bukwiye guturuka ku muntu bireba, ku wo mu muryango wa hafi, cyangwa ku watanze ayo makuru.",
     "corr.includeTitle": "Ibyo ugomba kugaragaza",
@@ -1171,13 +1247,14 @@
     { page: "voices", href: "family-voices.html", key: "navShort.voices" },
     { page: "youth", href: "next-generation.html", key: "navShort.youth" },
     { page: "about", href: "about.html", key: "navShort.about" },
+    { page: "team", href: "team.html", key: "navShort.team" },
     { page: "method", href: "methodology.html", key: "navShort.method" },
     { page: "share", href: "share.html", key: "navShort.share", cta: true }
   ];
 
   var PAGE_TITLE_KEY = {
     home: null, explore: "nav.explore", memorial: "nav.memorial", timeline: "nav.timeline",
-    share: "nav.share", voices: "nav.voices", youth: "nav.youth", about: "nav.about",
+    share: "nav.share", voices: "nav.voices", youth: "nav.youth", about: "nav.about", team: "nav.team",
     method: "nav.method", contact: "nav.contact", privacy: "nav.privacy", terms: "nav.terms",
     corrections: "nav.corrections"
   };
@@ -1258,7 +1335,7 @@
               link("next-generation.html", "nav.youth") + link("share.html", "nav.share") +
             "</ul></nav>" +
             '<nav aria-label="' + esc(t("footer.project")) + '"><p class="footer-title">' + esc(t("footer.project")) + "</p><ul>" +
-              link("about.html", "nav.about") + link("methodology.html", "nav.method") + link("contact.html", "nav.contact") +
+              link("about.html", "nav.about") + link("team.html", "nav.team") + link("methodology.html", "nav.method") + link("contact.html", "nav.contact") +
             "</ul></nav>" +
             '<nav aria-label="' + esc(t("footer.policies")) + '"><p class="footer-title">' + esc(t("footer.policies")) + "</p><ul>" +
               link("privacy.html", "nav.privacy") + link("terms.html", "nav.terms") + link("corrections.html", "nav.corrections") +
@@ -1962,6 +2039,35 @@
     if (btn) btn.focus();
   }
 
+  function renderTeam() {
+    var mount = $("#team-grid");
+    if (!mount) return;
+    var list = (DATA.team || []).filter(function (m) { return m && m.name; });
+    if (!list.length) { mount.innerHTML = '<p class="empty-note">' + esc(t("team.empty")) + "</p>"; return; }
+    function loc(v) { return !v ? "" : typeof v === "string" ? v : (v[lang] || v.en || ""); }
+    mount.innerHTML = list.map(function (m) {
+      var photo = m.image
+        ? '<img src="' + esc(m.image) + '" alt="' + esc(m.name) + '"' + (m.position ? ' style="object-position: ' + esc(m.position) + '"' : "") + ">"
+        : '<span aria-hidden="true">' + esc(initials(m.name)) + "</span>";
+      return '<article class="team-card"><div class="team-photo">' + photo + "</div>" +
+        '<h2 class="team-name">' + esc(m.name) + "</h2>" +
+        (loc(m.role) ? '<p class="team-role">' + esc(loc(m.role)) + "</p>" : "") +
+        (loc(m.bio) ? '<div class="team-bio">' + loc(m.bio).split(/\n\s*\n/).map(function (para) { return "<p>" + esc(para) + "</p>"; }).join("") + "</div>" : "") + "</article>";
+    }).join("");
+    var gal = $("#team-gallery");
+    var shots = [];
+    list.forEach(function (m) { (m.gallery || []).forEach(function (g) { shots.push({ g: g, name: m.name }); }); });
+    if (gal && shots.length) {
+      gal.hidden = false;
+      $(".team-gallery-grid", gal).innerHTML = shots.map(function (s) {
+        var cap = loc(s.g.caption);
+        return '<figure class="team-shot"><img src="' + esc(s.g.src) + '" alt="' + esc(s.name + (cap ? ": " + cap : "")) + '" loading="lazy"' +
+          (s.g.position ? ' style="object-position: ' + esc(s.g.position) + '"' : "") + ">" +
+          "<figcaption><strong>" + esc(s.name) + "</strong>" + (cap ? "<span>" + esc(cap) + "</span>" : "") + "</figcaption></figure>";
+      }).join("");
+    }
+  }
+
   function start() {
     document.documentElement.lang = lang;
     renderHeader();
@@ -1975,6 +2081,7 @@
       case "timeline": renderTimeline(); break;
       case "voices": renderVoices(); break;
       case "share": initShare(); break;
+      case "team": renderTeam(); break;
     }
     // Close the mobile menu if the window grows to desktop width.
     window.addEventListener("resize", function () {

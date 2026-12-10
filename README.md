@@ -28,7 +28,7 @@ Double-click `index.html`. Everything works offline.
 
 - **The people in `js/data.js` are real.** Records are summarised from cited public sources and must be reviewed by the foundation. Family submissions need written consent. Anything in `data.js` is public.
 - Never put unconsented memories, private testimony, or contact details in `data.js`.
-- Add the foundation's official contact address in `contact.html` and `corrections.html`. Search for `contact address to be added`.
+- The official contact email (processtrust14@gmail.com) is shown in `contact.html` and `corrections.html`.
 - Have native speakers review the **Kinyarwanda** and **French** interface strings in `js/main.js`.
 - Check every timeline citation against the original document.
 - The Share a Story form keeps drafts **only in the visitor's browser** (localStorage, unencrypted). The site cannot receive submissions. Do not add a password or "admin login" in JavaScript, because that would provide no real security on GitHub Pages.

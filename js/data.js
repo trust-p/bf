@@ -444,5 +444,29 @@ window.NFR_DATA = {
         { title: "United Nations International Residual Mechanism for Criminal Tribunals, ICTR archive site", url: "https://unictr.irmct.org/" }
       ]
     }
+  ],
+
+  /* Leadership Committee of the Byampiriye Foundation.
+     Add one entry per member, in the order they should appear.
+     Put photos in images/team/ (square or portrait works best).
+     {
+       name: "Full Name",
+       role: { en: "President", fr: "Présidente", rw: "Perezida" },
+       image: "images/team/full-name.jpg",
+       bio: { en: "One or two sentences.", fr: "...", rw: "..." }   // optional
+     } */
+  team: [
+    {
+      name: "Claudine Mukashema",
+      role: { en: "Founder", fr: "Fondatrice", rw: "Uwashinze Fondation" },
+      bio: {"fr":"Claudine Mukashema, née au Rwanda, est la cadette d’une fratrie de sept enfants. Très proche de ses parents, elle a hérité de profondes valeurs humaines et d’une vision tournée vers l’avenir.\n\nInfirmière de formation, elle arrive en France en 2001, où elle acquiert une expérience en psychiatrie, en langue des signes et en braille, avant de poursuivre ses études à Poitiers et de s’installer en Belgique.\n\nMère de cinq enfants, autoéditrice, coauteure et fondatrice de la Fondation Byampiriye, elle s’engage pour le développement humain et social, notamment auprès des associations œuvrant dans la région des Grands Lacs.","en":"Claudine Mukashema was born in Rwanda, the youngest of seven children. Very close to her parents, she inherited deep human values and a forward-looking vision.\n\nA nurse by training, she came to France in 2001, where she gained experience in psychiatry, sign language and braille, before continuing her studies in Poitiers and settling in Belgium.\n\nA mother of five, self-published author, co-author and founder of the Byampiriye Foundation, she is committed to human and social development, especially alongside associations working in the Great Lakes Region.","rw":"Claudine Mukashema yavukiye mu Rwanda, akaba ari bucura mu muryango w’abana barindwi. Yari hafi cyane y’ababyeyi be, abakuraho indangagaciro zikomeye z’ubumuntu n’icyerekezo cyita ku hazaza.\n\nYize ubuforomo, agera mu Bufaransa mu 2001, ahakura ubunararibonye mu buvuzi bw’indwara zo mu mutwe, mu rurimi rw’amarenga no mu nyandiko ya braille, nyuma akomereza amasomo i Poitiers, hanyuma atura mu Bubiligi.\n\nNi umubyeyi w’abana batanu, umwanditsi wisohorera ibitabo, umwanditsi ufatanya n’abandi, akaba ari na we washinze Fondation Byampiriye. Yiyemeje guteza imbere imibereho myiza y’abantu n’iterambere ry’abaturage, cyane cyane afatanyije n’imiryango ikorera mu Karere k’Ibiyaga Bigari."},
+      image: "images/team/claudine-mukashema.jpg",
+      position: "center 18%",
+      gallery: [
+        { src: "images/team/claudine-mukashema.jpg", position: "center 25%", caption: { "en": "Speaking at the United Nations, Geneva: bringing the voices of the Great Lakes region to the international table.", "fr": "Prise de parole aux Nations unies, à Genève : porter les voix de la région des Grands Lacs à la table internationale.", "rw": "Atanga ijambo mu Muryango w'Abibumbye i Genève: ageza amajwi y'Akarere k'Ibiyaga Bigari ku rwego mpuzamahanga." } },
+        { src: "images/team/claudine-mukashema-geneva.jpg", position: "center 45%", caption: { "en": "At the Palais des Nations, Geneva, where nations meet and where the Great Lakes region must be heard.", "fr": "Au Palais des Nations, à Genève, là où les nations se rencontrent et où la région des Grands Lacs doit être entendue.", "rw": "Ku Ngoro y'Umuryango w'Abibumbye i Genève, aho ibihugu bihurira, kandi aho ijwi ry'Akarere k'Ibiyaga Bigari rigomba kumvikana." } },
+        { src: "images/team/claudine-mukashema-un-session.jpg", position: "30% center", caption: { "en": "In session at the UN: advocating for peace and security in the Great Lakes region.", "fr": "En séance à l'ONU : plaider pour la paix et la sécurité dans la région des Grands Lacs.", "rw": "Mu nama ya Loni: aharanira amahoro n'umutekano mu Karere k'Ibiyaga Bigari." } }
+      ]
+    }
   ]
 };
