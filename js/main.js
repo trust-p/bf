@@ -1,5 +1,5 @@
 /*
- * Never Forgotten Rwanda — shared script
+ * Never Forgotten Our Heroes — shared script
  * A project of the Byampiriye Foundation
  *
  * - Inserts the shared header and footer so pages never drift apart.
@@ -36,10 +36,10 @@
   var I18N = {};
 
   I18N.en = {
-    "site.name": "Never Forgotten Rwanda",
+    "site.name": "Never Forgotten Our Heroes",
     "site.foundation": "Byampiriye Foundation",
     "site.tagline": "Every Life Has a Story. Every Story Deserves to Be Remembered.",
-    "site.projectOf": "Never Forgotten Rwanda is a project of the Byampiriye Foundation.",
+    "site.projectOf": "Never Forgotten Our Heroes is a project of the Byampiriye Foundation.",
     "skip": "Skip to main content",
     "demo.banner": "Records are summarised from public sources and await review by the foundation.",
     "nav.menu": "Menu",
@@ -119,6 +119,7 @@
     "voice.inMemoryOf": "in memory of",
     "voices.empty": "No consented memories have been published yet.",
     "langNote.data": "",
+    "langNote.memories": "",
     "tl.langNote": "",
     "tl.sources": "Sources",
     "tl.disputed": "Disputed",
@@ -173,7 +174,7 @@
     "share.storageFail": "Your browser did not allow the draft to be saved. Please download a copy so you do not lose your work.",
     "share.confirmations": "Confirmations",
     "share.noneConfirmed": "None yet",
-    "share.fileTitle": "Never Forgotten Rwanda — private draft",
+    "share.fileTitle": "Never Forgotten Our Heroes — private draft",
     "share.fileNote": "This file was created in your own browser. It has not been sent to anyone and has not been published.",
     "share.reference": "Reference",
     "share.savedOn": "Saved",
@@ -181,10 +182,10 @@
   };
 
   I18N.fr = {
-    "site.name": "Never Forgotten Rwanda",
+    "site.name": "Never Forgotten Our Heroes",
     "site.foundation": "Byampiriye Foundation",
     "site.tagline": "Chaque vie a une histoire. Chaque histoire mérite qu'on s'en souvienne.",
-    "site.projectOf": "Never Forgotten Rwanda est un projet de la Byampiriye Foundation.",
+    "site.projectOf": "Never Forgotten Our Heroes est un projet de la Byampiriye Foundation.",
     "skip": "Aller au contenu principal",
     "demo.banner": "Les dossiers sont résumés à partir de sources publiques et attendent l'examen de la fondation.",
     "nav.menu": "Menu",
@@ -263,8 +264,9 @@
 
     "voice.inMemoryOf": "en mémoire de",
     "voices.empty": "Aucun souvenir n'a encore été publié avec consentement.",
-    "langNote.data": "Ce texte est présenté en anglais, la langue dans laquelle il a été rédigé. Aucune traduction relue n'est encore disponible.",
-    "tl.langNote": "Les entrées de la chronologie sont présentées en anglais jusqu'à ce qu'une traduction relue soit disponible.",
+    "langNote.data": "Les textes de ces dossiers sont une traduction provisoire de l'anglais, pas encore relue par un locuteur natif. En cas de doute, la version anglaise fait référence.",
+    "langNote.memories": "Les souvenirs sont présentés dans la langue dans laquelle ils ont été donnés.",
+    "tl.langNote": "Les entrées de la chronologie sont une traduction provisoire de l'anglais, pas encore relue. Une entrée sans traduction est présentée en anglais.",
     "tl.sources": "Sources",
     "tl.disputed": "Contesté",
     "tl.external": "(ouvre un autre site)",
@@ -318,7 +320,7 @@
     "share.storageFail": "Votre navigateur n'a pas permis d'enregistrer le brouillon. Téléchargez une copie pour ne pas perdre votre travail.",
     "share.confirmations": "Confirmations",
     "share.noneConfirmed": "Aucune pour l'instant",
-    "share.fileTitle": "Never Forgotten Rwanda — brouillon privé",
+    "share.fileTitle": "Never Forgotten Our Heroes — brouillon privé",
     "share.fileNote": "Ce fichier a été créé dans votre propre navigateur. Il n'a été envoyé à personne et n'a pas été publié.",
     "share.reference": "Référence",
     "share.savedOn": "Enregistré",
@@ -500,7 +502,7 @@
     "about.eyebrow": "Le projet",
     "about.title": "À propos du projet",
     "about.whoTitle": "Qui nous sommes",
-    "about.who1": "Never Forgotten Rwanda est un projet de la Byampiriye Foundation. C'est une archive numérique de mémoire pour les personnes qui ont perdu la vie, qui ont disparu ou dont le sort n'a jamais été élucidé.",
+    "about.who1": "Never Forgotten Our Heroes est un projet de la Byampiriye Foundation. C'est une archive numérique de mémoire pour les personnes qui ont perdu la vie, qui ont disparu ou dont le sort n'a jamais été élucidé.",
     "about.who2": "Notre objectif est simple : garder vivante la mémoire de chaque personne et consigner avec soin et honnêteté ce que l'on sait d'elle.",
     "about.principlesTitle": "Nos principes",
     "about.p1t": "Dignité",
@@ -570,7 +572,7 @@
     "method.writing3": "Nous n'appelons pas quelqu'un un héros, ni ne lui attribuons un autre titre, simplement parce qu'un proche a écrit à son sujet.",
     "method.writing4": "Lorsque la responsabilité ou l'interprétation est contestée, nous disons qu'elle est contestée.",
     "method.langTitle": "Langues et traduction",
-    "method.lang1": "L'interface est disponible en kinyarwanda, en anglais et en français. Les témoignages sont présentés dans la langue dans laquelle ils ont été donnés. Nous ne publions pas de traduction automatique d'un témoignage comme si elle avait été relue. Une traduction n'est ajoutée qu'après vérification par une personne qualifiée.",
+    "method.lang1": "L'interface est disponible en kinyarwanda, en anglais et en français. Les témoignages sont présentés dans la langue dans laquelle ils ont été donnés. Nous ne publions pas de traduction automatique d'un témoignage comme si elle avait été relue. Les résumés des dossiers et la chronologie sont rédigés en anglais ; leurs traductions en français et en kinyarwanda sont provisoires et signalées comme telles jusqu'à leur relecture par une personne qualifiée.",
 
     /* Contact */
     "contact.eyebrow": "Nous écrire",
@@ -616,7 +618,7 @@
     "terms.updated": "Dernière mise à jour : 3 décembre 2026.",
     "terms.lead": "Merci d'utiliser cette archive avec le même respect que dans un lieu de mémoire.",
     "terms.purposeTitle": "Objet",
-    "terms.purpose1": "Never Forgotten Rwanda est une archive de mémoire de la Byampiriye Foundation. Elle est proposée à des fins de mémoire, d'éducation et de recherche.",
+    "terms.purpose1": "Never Forgotten Our Heroes est une archive de mémoire de la Byampiriye Foundation. Elle est proposée à des fins de mémoire, d'éducation et de recherche.",
     "terms.demoTitle": "Dossiers issus de sources publiques",
     "terms.demo1": "Les personnes présentées sur ce site sont réelles. Leurs pages résument des sources publiques et attendent l'examen de la fondation. Vérifiez les sources citées avant de les utiliser.",
     "terms.accuracyTitle": "Exactitude",
@@ -626,7 +628,7 @@
     "terms.respect2": "N'utilisez pas son contenu pour propager la haine, ni pour nier ou banaliser des atrocités.",
     "terms.respect3": "Ne présentez pas une allégation de ce site comme une preuve de culpabilité.",
     "terms.reuseTitle": "Citation et réutilisation",
-    "terms.reuse1": "Vous pouvez créer un lien vers toute page publique. Si vous citez une page, mentionnez Never Forgotten Rwanda, indiquez l'adresse de la page et précisez son statut de documentation et sa date d'examen. Les souvenirs familiaux ne peuvent pas être réutilisés hors contexte.",
+    "terms.reuse1": "Vous pouvez créer un lien vers toute page publique. Si vous citez une page, mentionnez Never Forgotten Our Heroes, indiquez l'adresse de la page et précisez son statut de documentation et sa date d'examen. Les souvenirs familiaux ne peuvent pas être réutilisés hors contexte.",
     "terms.changesTitle": "Modifications",
     "terms.changes1": "Nous pouvons corriger, mettre à jour ou retirer des pages à tout moment, notamment à la suite de la demande d'une famille.",
 
@@ -650,10 +652,10 @@
   };
 
   I18N.rw = {
-    "site.name": "Never Forgotten Rwanda",
+    "site.name": "Never Forgotten Our Heroes",
     "site.foundation": "Byampiriye Foundation",
     "site.tagline": "Buri buzima bufite inkuru. Buri nkuru ikwiye kwibukwa.",
-    "site.projectOf": "Never Forgotten Rwanda ni umushinga wa Byampiriye Foundation.",
+    "site.projectOf": "Never Forgotten Our Heroes ni umushinga wa Byampiriye Foundation.",
     "skip": "Jya ku bikubiye muri iyi paji",
     "demo.banner": "Inyandiko zavuye mu nkomoko rusange kandi zitegereje gusuzumwa na fondasiyo.",
     "nav.menu": "Urutonde",
@@ -732,8 +734,9 @@
 
     "voice.inMemoryOf": "mu kwibuka",
     "voices.empty": "Nta byibukwa byemerewe gutangazwa birashyirwaho.",
-    "langNote.data": "Iyi nyandiko iri mu Cyongereza, ururimi yanditswemo. Nta busemuzi bwasuzumwe buraboneka.",
-    "tl.langNote": "Ibiri mu ngengabihe biri mu Cyongereza kugeza igihe hazabonekera ubusemuzi bwasuzumwe.",
+    "langNote.data": "Izi nyandiko zahinduwe by'agateganyo zivanywe mu Cyongereza; ntizirasuzumwa n'uvuga ururimi kavukire. Iyo hari ugushidikanya, hakurikizwa iy'Icyongereza.",
+    "langNote.memories": "Ibyibukwa bigaragazwa mu rurimi byatanzwemo.",
+    "tl.langNote": "Ibiri mu ngengabihe byahinduwe by'agateganyo bivanywe mu Cyongereza, ntibirasuzumwa. Ibitarahindurwa bigaragazwa mu Cyongereza.",
     "tl.sources": "Inkomoko",
     "tl.disputed": "Bigibwaho impaka",
     "tl.external": "(ifungura urundi rubuga)",
@@ -787,7 +790,7 @@
     "share.storageFail": "Mushakisha yawe ntiyemeye kubika inyandiko. Kuramo kopi kugira ngo utabura ibyo wanditse.",
     "share.confirmations": "Ibyemejwe",
     "share.noneConfirmed": "Nta na kimwe kiremezwa",
-    "share.fileTitle": "Never Forgotten Rwanda — inyandiko y'agateganyo bwite",
+    "share.fileTitle": "Never Forgotten Our Heroes — inyandiko y'agateganyo bwite",
     "share.fileNote": "Iyi dosiye yakorewe muri mushakisha yawe. Ntiyoherejwe ku muntu n'umwe kandi ntiyatangajwe.",
     "share.reference": "Nimero y'indango",
     "share.savedOn": "Yabitswe",
@@ -969,7 +972,7 @@
     "about.eyebrow": "Umushinga",
     "about.title": "Ibyerekeye umushinga",
     "about.whoTitle": "Abo turi bo",
-    "about.who1": "Never Forgotten Rwanda ni umushinga wa Byampiriye Foundation. Ni ububiko bw'urwibutso bwo kuri murandasi bw'abantu babuze ubuzima, ababuriwe irengero, n'abo ibyababayeho bitigeze bimenyekana.",
+    "about.who1": "Never Forgotten Our Heroes ni umushinga wa Byampiriye Foundation. Ni ububiko bw'urwibutso bwo kuri murandasi bw'abantu babuze ubuzima, ababuriwe irengero, n'abo ibyababayeho bitigeze bimenyekana.",
     "about.who2": "Intego yacu yoroshye: gukomeza kwibuka buri muntu, no kwandika mu bwitonzi no mu kuri ibimuzwiho.",
     "about.principlesTitle": "Amahame yacu",
     "about.p1t": "Icyubahiro",
@@ -1039,7 +1042,7 @@
     "method.writing3": "Ntitwita umuntu intwari, cyangwa ngo tumuhe irindi zina ry'icyubahiro, kubera gusa ko uwo mu muryango we yamwanditseho.",
     "method.writing4": "Aho uruhare cyangwa ubusobanuro bigibwaho impaka, tubivuga.",
     "method.langTitle": "Indimi n'ubusemuzi",
-    "method.lang1": "Urubuga ruboneka mu Kinyarwanda, mu Cyongereza no mu Gifaransa. Ubuhamya bugaragazwa mu rurimi bwatanzwemo. Ntidutangaza ubusemuzi bwakozwe n'imashini nk'aho bwasuzumwe. Ubusemuzi bwongerwaho gusa nyuma y'uko umuntu ubifitiye ubushobozi abugenzuye.",
+    "method.lang1": "Urubuga ruboneka mu Kinyarwanda, mu Cyongereza no mu Gifaransa. Ubuhamya bugaragazwa mu rurimi bwatanzwemo. Ntidutangaza ubusemuzi bwakozwe n'imashini nk'aho bwasuzumwe. Incamake z'inyandiko n'ingengabihe byanditswe mu Cyongereza; ubusemuzi bwabyo mu Gifaransa no mu Kinyarwanda ni ubw'agateganyo kandi bigaragazwa, kugeza bugenzuwe n'umuntu ubifitiye ubushobozi.",
 
     /* Contact */
     "contact.eyebrow": "Twandikire",
@@ -1085,7 +1088,7 @@
     "terms.updated": "Byavuguruwe bwa nyuma: 3 Ukuboza 2026.",
     "terms.lead": "Turagusaba gukoresha ubu bubiko n'icyubahiro nk'icyo wagaragaza ahantu ho kwibukira.",
     "terms.purposeTitle": "Intego",
-    "terms.purpose1": "Never Forgotten Rwanda ni ububiko bw'urwibutso bwa Byampiriye Foundation. Bugenewe kwibuka, uburezi n'ubushakashatsi.",
+    "terms.purpose1": "Never Forgotten Our Heroes ni ububiko bw'urwibutso bwa Byampiriye Foundation. Bugenewe kwibuka, uburezi n'ubushakashatsi.",
     "terms.demoTitle": "Inyandiko zavuye mu nkomoko rusange",
     "terms.demo1": "Abantu bagaragara kuri uru rubuga babayeho koko. Paji zabo ni incamake z'inkomoko rusange kandi zitegereje gusuzumwa na fondasiyo. Banza ugenzure inkomoko zavuzwe mbere yo kuzikoresha.",
     "terms.accuracyTitle": "Ukuri kw'amakuru",
@@ -1095,7 +1098,7 @@
     "terms.respect2": "Ntugakoreshe ibiburimo mu gukwirakwiza urwango, cyangwa guhakana no gupfobya ubwicanyi ndengakamere.",
     "terms.respect3": "Ntugafate ikirego kiri kuri uru rubuga nk'ikimenyetso cy'icyaha.",
     "terms.reuseTitle": "Gusubiramo no kongera gukoresha",
-    "terms.reuse1": "Ushobora gushyira ihuza kuri paji rusange iyo ari yo yose. Nusubiramo ibiri kuri paji, vuga Never Forgotten Rwanda, utange aderesi ya paji, kandi ugaragaze uko ihagaze n'itariki yasuzumiweho. Ibyibukwa by'imiryango ntibikwiye gukoreshwa bivanywe mu mwanya wabyo.",
+    "terms.reuse1": "Ushobora gushyira ihuza kuri paji rusange iyo ari yo yose. Nusubiramo ibiri kuri paji, vuga Never Forgotten Our Heroes, utange aderesi ya paji, kandi ugaragaze uko ihagaze n'itariki yasuzumiweho. Ibyibukwa by'imiryango ntibikwiye gukoreshwa bivanywe mu mwanya wabyo.",
     "terms.changesTitle": "Impinduka",
     "terms.changes1": "Dushobora gukosora, kuvugurura cyangwa gukuraho paji igihe icyo ari cyo cyose, cyane cyane iyo umuryango ubisabye.",
 
@@ -1141,6 +1144,11 @@
     }
     return s;
   }
+
+  /* Record text: the translation of an English sentence from data.js, or the English itself. */
+  function hasTr(s) { var d = (window.NFR_DATA_I18N || {})[lang]; return !!(d && Object.prototype.hasOwnProperty.call(d, s)); }
+  function tr(s) { return hasTr(s) ? window.NFR_DATA_I18N[lang][s] : s; }
+  function trLang(s) { return ' lang="' + (hasTr(s) ? lang : "en") + '"'; }
 
   function esc(value) {
     return String(value == null ? "" : value)
@@ -1265,7 +1273,7 @@
     corrections: "nav.corrections"
   };
 
-  var LOGO_IMG = '<img src="images/logo.jpg" alt="" width="44" height="44">';
+  var LOGO_IMG = '<img src="images/logo-foundation.jpg" alt="" width="77" height="52">';
 
   function isCurrent(item) {
     return item.page === PAGE || (PAGE === "memorial" && item.page === "explore");
@@ -1394,12 +1402,12 @@
     var cls = "portrait" + (extraClass ? " " + extraClass : "");
     if (!p.image) return '<div class="' + cls + '" aria-hidden="true">' + esc(initials(p.name)) + "</div>";
     if (p.image.wide) cls += " portrait-wide"; // shows the whole photo instead of a circle
-    return '<div class="' + cls + '"><img src="' + esc(p.image.src) + '" alt="' + (extraClass ? esc(p.image.alt || p.name) : "") + '"' +
+    return '<div class="' + cls + '"><img src="' + esc(p.image.src) + '" alt="' + (extraClass ? esc(tr(p.image.alt || p.name)) : "") + '"' +
       (p.image.position ? ' style="object-position: ' + esc(p.image.position) + '"' : "") + "></div>";
   }
 
   function cardHTML(p) {
-    var meta = [yearsText(p), p.profession, p.location].filter(Boolean).map(esc).join(" · ");
+    var meta = [yearsText(p), tr(p.profession), tr(p.location)].filter(Boolean).map(esc).join(" · ");
     return '<article class="card">' +
       portraitHTML(p, "") +
       '<div class="card-body">' +
@@ -1407,7 +1415,7 @@
         '<p class="meta">' + meta + "</p>" +
       "</div>" +
       '<div class="badge-row">' + statusBadge(p.status) + "</div>" +
-      '<p class="intro" lang="en">' + esc(p.intro) + "</p>" +
+      '<p class="intro"' + trLang(p.intro) + ">" + esc(tr(p.intro)) + "</p>" +
       '<div class="card-foot">' +
         '<span class="badge badge-source">' + esc(t("card.publicSource")) + "</span>" +
         '<span class="read-more" aria-hidden="true">' + esc(t("card.read")) + " →</span>" +
@@ -1477,7 +1485,7 @@
     function fillSelect(sel, values) {
       values.forEach(function (v) {
         var opt = document.createElement("option");
-        opt.value = v; opt.textContent = v; opt.lang = "en";
+        opt.value = v; opt.textContent = tr(v); opt.lang = hasTr(v) ? lang : "en";
         sel.appendChild(opt);
       });
     }
@@ -1533,6 +1541,9 @@
 
   function renderExplore() {
     if (!explore) return;
+    $$("#f-loc option, #f-prof option").forEach(function (o) {
+      if (o.value) { o.textContent = tr(o.value); o.lang = hasTr(o.value) ? lang : "en"; }
+    });
     var q = normalize($("#f-q").value);
     var from = parseInt($("#f-from").value, 10);
     var to = parseInt($("#f-to").value, 10);
@@ -1614,12 +1625,12 @@
     setTitle(p.name);
 
     function paragraphs(arr) {
-      return (arr || []).map(function (s) { return '<p lang="en">' + esc(s) + "</p>"; }).join("");
+      return (arr || []).map(function (s) { return "<p" + trLang(s) + ">" + esc(tr(s)) + "</p>"; }).join("");
     }
 
     var facts = [];
-    if (p.profession) facts.push([t("m.profession"), p.profession]);
-    if (p.location) facts.push([t("m.location"), p.location]);
+    if (p.profession) facts.push([t("m.profession"), tr(p.profession), p.profession]);
+    if (p.location) facts.push([t("m.location"), tr(p.location), p.location]);
     if (p.alternateNames && p.alternateNames.length) facts.push([t("m.alt"), p.alternateNames.join(", ")]);
 
     var known = p.known || {};
@@ -1629,19 +1640,19 @@
         '<h3 id="kb-' + k + '">' + esc(t("kb." + k)) + "</h3>" +
         '<p class="kb-desc">' + esc(t("kb." + k + "Desc")) + "</p>" +
         (items.length
-          ? '<ul lang="en">' + items.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>"
+          ? "<ul>" + items.map(function (s) { return "<li" + trLang(s) + ">" + esc(tr(s)) + "</li>"; }).join("") + "</ul>"
           : '<p class="empty">' + esc(t("m.noEntries")) + "</p>") +
       "</section>";
     }).join("");
 
     var sources = (p.sources || []).length
-      ? '<ul class="source-list" lang="en">' + p.sources.map(function (s) {
+      ? '<ul class="source-list">' + p.sources.map(function (s) {
           return "<li>" +
-            '<span class="s-type">' + esc(s.type) + (s.date ? " · " + esc(s.date) : "") + "</span>" +
-            '<strong class="s-title">' + (s.url
-              ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.title) + '<span class="visually-hidden" lang="' + lang + '"> ' + esc(t("tl.external")) + "</span></a>"
-              : esc(s.title)) + "</strong>" +
-            (s.note ? '<span class="s-note">' + esc(s.note) + "</span>" : "") +
+            '<span class="s-type"' + trLang(s.type) + ">" + esc(tr(s.type)) + (s.date ? " · " + esc(tr(s.date)) : "") + "</span>" +
+            '<strong class="s-title"' + trLang(s.title) + ">" + (s.url
+              ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(tr(s.title)) + '<span class="visually-hidden" lang="' + lang + '"> ' + esc(t("tl.external")) + "</span></a>"
+              : esc(tr(s.title))) + "</strong>" +
+            (s.note ? '<span class="s-note"' + trLang(s.note) + ">" + esc(tr(s.note)) + "</span>" : "") +
           "</li>";
         }).join("") + "</ul>"
       : '<p class="note">' + esc(t("m.noSources")) + "</p>";
@@ -1653,8 +1664,8 @@
       : '<p class="note">' + esc(t("m.noMemories")) + "</p>";
 
     var timeline = (p.timeline || []).length
-      ? '<ol class="mini-timeline" lang="en">' + p.timeline.map(function (e) {
-          return '<li><span class="y">' + esc(e.year) + '</span><span class="t">' + esc(e.text) + "</span></li>";
+      ? '<ol class="mini-timeline">' + p.timeline.map(function (e) {
+          return '<li><span class="y">' + esc(e.year) + '</span><span class="t"' + trLang(e.text) + ">" + esc(tr(e.text)) + "</span></li>";
         }).join("") + "</ol>"
       : "";
 
@@ -1673,14 +1684,14 @@
               '<span class="badge badge-source">' + esc(t("card.publicSource")) + "</span></div>" +
             "<h1>" + esc(p.name) + "</h1>" +
             '<p class="memorial-dates">' + esc(yearsText(p)) + "</p>" +
-            '<p class="memorial-intro" lang="en">' + esc(p.intro) + "</p>" +
+            '<p class="memorial-intro"' + trLang(p.intro) + ">" + esc(tr(p.intro)) + "</p>" +
             '<dl class="memorial-facts">' + facts.map(function (f) {
-              return "<div><dt>" + esc(f[0]) + ":</dt><dd" + (f[0] === t("m.alt") ? "" : ' lang="en"') + ">" + esc(f[1]) + "</dd></div>";
+              return "<div><dt>" + esc(f[0]) + ":</dt><dd" + (f[2] ? trLang(f[2]) : "") + ">" + esc(f[1]) + "</dd></div>";
             }).join("") + "</dl>" +
             (p.image ? '<p class="note photo-credit">' + esc(t("m.photo")) + ": " + (p.image.url
-              ? '<a href="' + esc(p.image.url) + '" target="_blank" rel="noopener noreferrer" lang="en">' + esc(p.image.credit) +
+              ? '<a href="' + esc(p.image.url) + '" target="_blank" rel="noopener noreferrer"' + trLang(p.image.credit) + ">" + esc(tr(p.image.credit)) +
                 '</a><span class="visually-hidden"> ' + esc(t("tl.external")) + "</span>"
-              : '<span lang="en">' + esc(p.image.credit) + "</span>") + "</p>" : "") +
+              : "<span" + trLang(p.image.credit) + ">" + esc(tr(p.image.credit)) + "</span>") + "</p>" : "") +
           "</div>" +
         "</div>" +
       "</div></section>" +
@@ -1762,10 +1773,10 @@
           : esc(s.title)) + "</li>";
       }).join("");
       return '<li class="tl-item">' +
-        '<time class="tl-date" datetime="' + esc(ev.date) + '">' + esc(ev.label) + "</time>" +
+        '<time class="tl-date" datetime="' + esc(ev.date) + '">' + esc(tr(ev.label)) + "</time>" +
         (ev.disputed ? '<span class="badge badge-disputed">' + esc(t("tl.disputed")) + "</span>" : "") +
-        '<h2 id="tl-' + i + '" lang="en">' + esc(ev.title) + "</h2>" +
-        '<p lang="en">' + esc(ev.text) + "</p>" +
+        '<h2 id="tl-' + i + '"' + trLang(ev.title) + ">" + esc(tr(ev.title)) + "</h2>" +
+        "<p" + trLang(ev.text) + ">" + esc(tr(ev.text)) + "</p>" +
         (srcs ? '<div class="tl-sources"><strong>' + esc(t("tl.sources")) + ':</strong><ul lang="en">' + srcs + "</ul></div>" : "") +
       "</li>";
     }).join("");
@@ -1778,7 +1789,7 @@
     var list = $("#voices-list");
     if (!list) return;
     var note = $("#voices-lang-note");
-    if (note) note.textContent = t("langNote.data");
+    if (note) note.textContent = t("langNote.memories");
     var mems = consentedMemories();
     list.innerHTML = mems.length
       ? mems.map(function (m) { return voiceHTML(m, true); }).join("")
@@ -2052,6 +2063,7 @@
     memorial: renderMemorial,
     timeline: renderTimeline,
     voices: renderVoices,
+    team: renderTeam,
     share: rerenderShare
   };
 
@@ -2115,7 +2127,7 @@
     }
     // Close the mobile menu if the window grows to desktop width.
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 1260) {
+      if (window.innerWidth > 1320) {
         var nav = $("#site-nav");
         var toggle = $(".nav-toggle");
         if (nav) nav.classList.remove("is-open");

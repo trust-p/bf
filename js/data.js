@@ -1,5 +1,5 @@
 /*
- * Never Forgotten Rwanda — public data file
+ * Never Forgotten Our Heroes — public data file
  * A project of the Byampiriye Foundation
  *
  * EVERYTHING IN THIS FILE IS PUBLIC. Anyone can read it in a browser.
@@ -379,6 +379,16 @@ window.NFR_DATA = {
       sources: [
         { title: "United Nations, Outreach Programme on the 1994 Genocide against the Tutsi in Rwanda", url: "https://www.un.org/en/preventgenocide/rwanda" },
         { title: "Encyclopaedia Britannica, “Rwanda genocide of 1994”", url: "https://www.britannica.com/event/Rwanda-genocide-of-1994" }
+      ]
+    },
+    {
+      date: "1994-07", // month only: places this entry after 7 April and before 19 July
+      label: "April – September 1994",
+      title: "Killings of civilians by the Rwandan Patriotic Front",
+      text: "Human Rights Watch reported that RPF soldiers killed thousands of civilians, in summary executions and in massacres, including at public meetings. It said they may have killed tens of thousands between April and July 1994, that almost all the victims were Hutu, and that the killings fell markedly after mid-September. It also said these killings have been poorly documented.",
+      disputed: false,
+      sources: [
+        { title: "Human Rights Watch, “Leave None to Tell the Story” (1999), chapter on the Rwandan Patriotic Front", url: "https://www.hrw.org/reports/1999/rwanda/Geno15-8-03.htm" }
       ]
     },
     {

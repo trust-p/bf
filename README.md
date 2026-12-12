@@ -1,4 +1,4 @@
-# Never Forgotten Rwanda
+# Never Forgotten Our Heroes
 
 *Every Life Has a Story. Every Story Deserves to Be Remembered.*
 
@@ -22,6 +22,7 @@ Double-click `index.html`. Everything works offline.
 | `index.html` and the other pages | One page each. They share the same header and footer. |
 | `css/styles.css` | The single shared stylesheet. |
 | `js/data.js` | **All public records**: people, consented memories, and the historical timeline. |
+| `js/data-translations.js` | Draft French and Kinyarwanda translations of the records in `data.js`, matched by the exact English sentence. |
 | `js/main.js` | Shared header and footer, translations, and the logic for each page. |
 
 ## Before real launch
