@@ -446,6 +446,19 @@ window.NFR_DATA = {
     }
   ],
 
+  /* Official social media of the Byampiriye Foundation only.
+     Paste the full https:// link between the quotes. Empty ones stay hidden. */
+  social: {
+    facebook: "",
+    instagram: "",
+    x: "",
+    youtube: "",
+    tiktok: "https://www.tiktok.com/@byampiriyefoundation",
+    whatsapp: "",
+    linkedin: "",
+    telegram: ""
+  },
+
   /* Leadership Committee of the Byampiriye Foundation.
      Add one entry per member, in the order they should appear.
      Put photos in images/team/ (square or portrait works best).
