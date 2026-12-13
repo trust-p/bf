@@ -4,8 +4,9 @@
  *
  * EVERYTHING IN THIS FILE IS PUBLIC. Anyone can read it in a browser.
  * The people below are REAL. Each record is summarised in our own words from
- * cited public sources, and awaits review by the foundation.
- * Never put private testimony, contact details, or unconsented memories here.
+ * cited public sources, or from testimony the family chose to publish
+ * (familyRecord: true), and awaits review by the foundation.
+ * Never put unconsented testimony, contact details, or unconsented memories here.
  *
  * Status codes:
  *   confirmed  = confirmed death
@@ -21,10 +22,77 @@ window.NFR_DATA = {
     dataVersion: "public-1",
     lastUpdated: "2026-12-03",
     sourceLanguage: "en",
-    notice: "Real people, summarised from cited public sources; foundation review pending."
+    notice: "Real people, summarised from cited public sources or family testimony; foundation review pending."
   },
 
+  /* The order here is the order shown on the site. */
   people: [
+    {
+      "slug": "onesphore-byampiliye",
+      "name": "Onesphore Byampiliye",
+      "image": {
+        "src": "images/people/onesphore-byampiliye.webp",
+        "alt": "Two people standing side by side in front of a leafy hedge",
+        "credit": "Provided to the project for this page; photographer not known",
+        "wide": true
+      },
+      "alternateNames": [
+        "Onesphore Byampiriye"
+      ],
+      "born": null,
+      "died": null,
+      "lastSeen": 1998,
+      "eventYear": 1998,
+      "location": "Rubavu, Gisenyi",
+      "profession": "Businessman",
+      "status": "missing",
+      "fictional": false,
+      "lastReviewed": "2026-12-03",
+      "intro": "A businessman from Gisenyi préfecture who was reportedly led away from his home in June 1998. His fate is not established in the sources reviewed.",
+      "whoTheyWere": [
+        "Onesphore Byampiliye was a businessman who lived in Rugerero secteur, Rubavu commune, Gisenyi préfecture."
+      ],
+      "story": [
+        "Amnesty International reported in July 1998 that he had left for Kigali in April and had recently returned home when he was led away on 29 June. It reported that his wife, Immaculée Twagiramariya, was killed the same day.",
+        "Amnesty International said it knew of no particular reason why the family had been targeted."
+      ],
+      "known": {
+        "documented": [
+          "Amnesty International issued Urgent Action 189/98 (AFR 47/27/98) about him on 3 July 1998. This documents that the appeal was made; it does not independently confirm the events."
+        ],
+        "family": [],
+        "eyewitness": [],
+        "allegations": [
+          "Amnesty International received reports that soldiers of the Rwandese Patriotic Army (RPA) led him away and killed his wife. This page does not name any individual and cannot confirm responsibility.",
+          "Amnesty International reported that he had earlier been threatened and beaten by RPA soldiers."
+        ],
+        "unresolved": [
+          "What happened to him after June 1998.",
+          "The exact date: Amnesty International gives 29 June for both events; Rwandan Lives Matter gives 28 June for him and the following day for his wife."
+        ]
+      },
+      "sources": [
+        {
+          "type": "Human rights organisation",
+          "title": "Amnesty International, Urgent Action 189/98, AFR 47/27/98",
+          "date": "1998-07-03",
+          "url": "https://www.amnesty.org/en/documents/afr47/027/1998/en/"
+        },
+        {
+          "type": "Advocacy website",
+          "title": "Rwandan Lives Matter (independent advocacy website), record 244",
+          "date": "read 2026-12-03",
+          "url": "https://www.rwandanlivesmatter.site/victim/244",
+          "note": "Starting point only. Its wording and conclusions are not adopted here."
+        }
+      ],
+      "timeline": [
+        {
+          "year": 1998,
+          "text": "Reportedly led away from his home on 28 or 29 June. Sources differ."
+        }
+      ]
+    },
     {
       "slug": "kizito-mihigo",
       "name": "Kizito Mihigo",
@@ -270,72 +338,6 @@ window.NFR_DATA = {
         {
           "year": 2026,
           "text": "Died in May, on the day of his scheduled release."
-        }
-      ]
-    },
-    {
-      "slug": "onesphore-byampiliye",
-      "name": "Onesphore Byampiliye",
-      "image": {
-        "src": "images/people/onesphore-byampiliye.webp",
-        "alt": "Two people standing side by side in front of a leafy hedge",
-        "credit": "Provided to the project for this page; photographer not known",
-        "wide": true
-      },
-      "alternateNames": [
-        "Onesphore Byampiriye"
-      ],
-      "born": null,
-      "died": null,
-      "lastSeen": 1998,
-      "eventYear": 1998,
-      "location": "Rubavu, Gisenyi",
-      "profession": "Businessman",
-      "status": "missing",
-      "fictional": false,
-      "lastReviewed": "2026-12-03",
-      "intro": "A businessman from Gisenyi préfecture who was reportedly led away from his home in June 1998. His fate is not established in the sources reviewed.",
-      "whoTheyWere": [
-        "Onesphore Byampiliye was a businessman who lived in Rugerero secteur, Rubavu commune, Gisenyi préfecture."
-      ],
-      "story": [
-        "Amnesty International reported in July 1998 that he had left for Kigali in April and had recently returned home when he was led away on 29 June. It reported that his wife, Immaculée Twagiramariya, was killed the same day.",
-        "Amnesty International said it knew of no particular reason why the family had been targeted."
-      ],
-      "known": {
-        "documented": [
-          "Amnesty International issued Urgent Action 189/98 (AFR 47/27/98) about him on 3 July 1998. This documents that the appeal was made; it does not independently confirm the events."
-        ],
-        "family": [],
-        "eyewitness": [],
-        "allegations": [
-          "Amnesty International received reports that soldiers of the Rwandese Patriotic Army (RPA) led him away and killed his wife. This page does not name any individual and cannot confirm responsibility.",
-          "Amnesty International reported that he had earlier been threatened and beaten by RPA soldiers."
-        ],
-        "unresolved": [
-          "What happened to him after June 1998.",
-          "The exact date: Amnesty International gives 29 June for both events; Rwandan Lives Matter gives 28 June for him and the following day for his wife."
-        ]
-      },
-      "sources": [
-        {
-          "type": "Human rights organisation",
-          "title": "Amnesty International, Urgent Action 189/98, AFR 47/27/98",
-          "date": "1998-07-03",
-          "url": "https://www.amnesty.org/en/documents/afr47/027/1998/en/"
-        },
-        {
-          "type": "Advocacy website",
-          "title": "Rwandan Lives Matter (independent advocacy website), record 244",
-          "date": "read 2026-12-03",
-          "url": "https://www.rwandanlivesmatter.site/victim/244",
-          "note": "Starting point only. Its wording and conclusions are not adopted here."
-        }
-      ],
-      "timeline": [
-        {
-          "year": 1998,
-          "text": "Reportedly led away from his home on 28 or 29 June. Sources differ."
         }
       ]
     }

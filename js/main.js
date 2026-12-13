@@ -41,7 +41,7 @@
     "site.tagline": "Every Life Has a Story. Every Story Deserves to Be Remembered.",
     "site.projectOf": "Never Forgotten Our Heroes is a project of the Byampiriye Foundation.",
     "skip": "Skip to main content",
-    "demo.banner": "Records are summarised from public sources and await review by the foundation.",
+    "demo.banner": "Records come from public sources or family testimony and await review by the foundation.",
     "nav.menu": "Menu",
     "nav.label": "Main navigation",
     "nav.footer": "Footer",
@@ -109,6 +109,7 @@
     "card.lastSeen": "Last seen",
     "card.read": "Read their story",
     "card.publicSource": "From public sources",
+    "card.familySource": "From family testimony",
     "card.yearUnknown": "Year unknown",
 
     "stat.profiles": "Profiles in this archive",
@@ -162,6 +163,7 @@
     "m.noSources": "No sources have been recorded.",
     "m.correction": "See an error? Request a correction",
     "m.publicSource": "This page is about a real person. It is summarised from the public sources listed below, has not yet been reviewed by the foundation, and was not submitted by the family. Family members may ask for a correction or removal.",
+    "m.familySource": "This page is about a real person. It is based on testimony given by the family and has not been independently verified or reviewed by the foundation. It presents what the family reports, not established facts.",
 
     "share.stepOf": "Step {n} of {total}",
     "share.errRequired": "Please fill in the required fields marked with an asterisk (*).",
@@ -187,7 +189,7 @@
     "site.tagline": "Chaque vie a une histoire. Chaque histoire mérite qu'on s'en souvienne.",
     "site.projectOf": "Never Forgotten Our Heroes est un projet de la Byampiriye Foundation.",
     "skip": "Aller au contenu principal",
-    "demo.banner": "Les dossiers sont résumés à partir de sources publiques et attendent l'examen de la fondation.",
+    "demo.banner": "Les dossiers proviennent de sources publiques ou de témoignages familiaux et attendent l'examen de la fondation.",
     "nav.menu": "Menu",
     "nav.label": "Navigation principale",
     "nav.footer": "Pied de page",
@@ -255,6 +257,7 @@
     "card.lastSeen": "Vu(e) pour la dernière fois en",
     "card.read": "Lire son histoire",
     "card.publicSource": "Sources publiques",
+    "card.familySource": "Témoignage familial",
     "card.yearUnknown": "Année inconnue",
 
     "stat.profiles": "Profils dans cette archive",
@@ -308,6 +311,7 @@
     "m.noSources": "Aucune source n'a été enregistrée.",
     "m.correction": "Une erreur ? Demander une correction",
     "m.publicSource": "Cette page concerne une personne réelle. Elle est résumée à partir des sources publiques citées ci-dessous, n'a pas encore été examinée par la fondation et n'a pas été transmise par la famille. Les proches peuvent demander une correction ou un retrait.",
+    "m.familySource": "Cette page concerne une personne réelle. Elle repose sur un témoignage donné par la famille et n'a été ni vérifiée de manière indépendante ni examinée par la fondation. Elle présente ce que rapporte la famille, et non des faits établis.",
 
     "share.stepOf": "Étape {n} sur {total}",
     "share.errRequired": "Veuillez remplir les champs obligatoires marqués d'un astérisque (*).",
@@ -333,7 +337,7 @@
     "home.ctaExplore": "Découvrir leurs histoires",
     "home.ctaShare": "Partager l'histoire d'un proche",
     "home.livesTitle": "Plus que des noms. C'étaient des vies humaines.",
-    "home.livesText": "Chaque page mémorielle réunit qui était la personne, ce que l'on sait d'elle et les sources utilisées. Les profils présentés ici concernent des personnes réelles et sont résumés à partir de sources publiques.",
+    "home.livesText": "Chaque page de mémoire réunit qui était la personne, ce que l'on sait d'elle et les sources utilisées. Les profils présentés ici concernent des personnes réelles, et chacun indique s'il provient de sources publiques ou d'un témoignage familial.",
     "home.allStories": "Voir toutes les histoires",
     "home.countsTitle": "L'archive en un coup d'œil",
     "home.countsLabel": "Chiffres de démonstration, et non un recensement historique.",
@@ -374,6 +378,7 @@
     "explore.status": "Statut",
     "explore.allStatuses": "Tous les statuts",
     "explore.sort": "Trier par",
+    "explore.sortFeatured": "Ordre de la Fondation",
     "explore.sortNameAsc": "Nom (A–Z)",
     "explore.sortNameDesc": "Nom (Z–A)",
     "explore.sortYearAsc": "Année (la plus ancienne d'abord)",
@@ -549,7 +554,7 @@
     "about.fEndT": "6. Conclusion",
     "about.fEnd": "Fondation Byampiriye : ensemble, construisons la paix, œuvrons pour la réconciliation et promouvons l'humanité.",
     "about.stageTitle": "Étape actuelle",
-    "about.stage1": "Ceci est une première version statique. Ses dossiers concernent des personnes réelles, sont résumés à partir de sources publiques et attendent l'examen de la fondation. Aucun témoignage familial privé n'a été publié.",
+    "about.stage1": "Ceci est une première version statique. Ses dossiers concernent des personnes réelles. Ils proviennent de sources publiques ou de témoignages qu'une famille a choisi de publier, chaque page le précise, et ils attendent l'examen de la fondation.",
     "about.stage2": "Comme le site n'a pas de serveur, il ne peut pas recevoir de contributions. Les familles qui souhaitent partager une histoire peuvent préparer un brouillon dans leur propre navigateur et écrire plus tard à la fondation.",
 
     /* Methodology */
@@ -619,8 +624,8 @@
     "terms.lead": "Merci d'utiliser cette archive avec le même respect que dans un lieu de mémoire.",
     "terms.purposeTitle": "Objet",
     "terms.purpose1": "Never Forgotten Our Heroes est une archive de mémoire de la Byampiriye Foundation. Elle est proposée à des fins de mémoire, d'éducation et de recherche.",
-    "terms.demoTitle": "Dossiers issus de sources publiques",
-    "terms.demo1": "Les personnes présentées sur ce site sont réelles. Leurs pages résument des sources publiques et attendent l'examen de la fondation. Vérifiez les sources citées avant de les utiliser.",
+    "terms.demoTitle": "D'où viennent les dossiers",
+    "terms.demo1": "Les personnes présentées sur ce site sont réelles. Leurs pages résument des sources publiques ou des témoignages familiaux, comme l'indique chaque page, et attendent l'examen de la fondation. Vérifiez les sources citées avant de les reprendre.",
     "terms.accuracyTitle": "Exactitude",
     "terms.accuracy1": "Nous travaillons avec soin, mais les dossiers peuvent être incomplets ou contenir des erreurs. Les témoignages familiaux, les témoignages oculaires et les allégations sont présentés pour ce qu'ils sont, et non comme des faits établis. Rien sur ce site ne constitue une décision juridique.",
     "terms.respectTitle": "Utilisation respectueuse",
@@ -657,7 +662,7 @@
     "site.tagline": "Buri buzima bufite inkuru. Buri nkuru ikwiye kwibukwa.",
     "site.projectOf": "Never Forgotten Our Heroes ni umushinga wa Byampiriye Foundation.",
     "skip": "Jya ku bikubiye muri iyi paji",
-    "demo.banner": "Inyandiko zavuye mu nkomoko rusange kandi zitegereje gusuzumwa na fondasiyo.",
+    "demo.banner": "Inyandiko zavuye mu nkomoko rusange cyangwa mu buhamya bw'imiryango, kandi zitegereje gusuzumwa na fondasiyo.",
     "nav.menu": "Urutonde",
     "nav.label": "Ibice by'urubuga",
     "nav.footer": "Igice cyo hasi",
@@ -725,6 +730,7 @@
     "card.lastSeen": "Yaherukaga kubonwa",
     "card.read": "Soma inkuru ye",
     "card.publicSource": "Inkomoko rusange",
+    "card.familySource": "Ubuhamya bw'umuryango",
     "card.yearUnknown": "Umwaka ntuzwi",
 
     "stat.profiles": "Imyirondoro iri muri ubu bubiko",
@@ -778,6 +784,7 @@
     "m.noSources": "Nta nkomoko zanditswe.",
     "m.correction": "Wabonye ikosa? Saba ko rikosorwa",
     "m.publicSource": "Iyi paji ivuga umuntu wabayeho koko. Yavuye mu nkomoko rusange zavuzwe hasi, ntirasuzumwa na fondasiyo kandi ntiyatanzwe n'umuryango. Abo mu muryango bashobora gusaba ko ikosorwa cyangwa ikurwaho.",
+    "m.familySource": "Iyi paji ivuga umuntu wabayeho koko. Ishingiye ku buhamya bwatanzwe n'umuryango; ntiyagenzuwe n'inkomoko yigenga kandi ntirasuzumwa na fondasiyo. Igaragaza ibyo umuryango uvuga, si ukuri kwemejwe.",
 
     "share.stepOf": "Intambwe ya {n} kuri {total}",
     "share.errRequired": "Uzuza ibisabwa byashyizweho akanyenyeri (*).",
@@ -803,7 +810,7 @@
     "home.ctaExplore": "Sura inkuru zabo",
     "home.ctaShare": "Sangiza inkuru y'uwawe",
     "home.livesTitle": "Barenze kuba amazina. Bari ubuzima bw'abantu.",
-    "home.livesText": "Buri paji y'urwibutso ihuriza hamwe uwo umuntu yari we, ibimuzwiho, n'inkomoko z'ayo makuru. Imyirondoro iri hano ni iy'abantu babayeho koko, yavuye mu nkomoko rusange.",
+    "home.livesText": "Buri paji y'urwibutso ihuriza hamwe uwo umuntu yari we, ibimuzwiho, n'inkomoko z'ayo makuru. Imyirondoro iri hano ni iy'abantu babayeho koko, kandi buri wose ugaragaza niba waravuye mu nkomoko rusange cyangwa mu buhamya bw'umuryango.",
     "home.allStories": "Reba inkuru zose",
     "home.countsTitle": "Ububiko mu ncamake",
     "home.countsLabel": "Imibare y'igerageza, si ibarura ry'amateka.",
@@ -844,6 +851,7 @@
     "explore.status": "Uko bihagaze",
     "explore.allStatuses": "Byose",
     "explore.sort": "Tondeka ukurikije",
+    "explore.sortFeatured": "Urutonde rwa Fondation",
     "explore.sortNameAsc": "Izina (A–Z)",
     "explore.sortNameDesc": "Izina (Z–A)",
     "explore.sortYearAsc": "Umwaka (uwa kera mbere)",
@@ -1019,7 +1027,7 @@
     "about.fEndT": "6. Umusozo",
     "about.fEnd": "Fondation Byampiriye: Dufatanyije kubaka amahoro, duharanira ubwiyunge, duteza imbere ubumuntu.",
     "about.stageTitle": "Aho tugeze",
-    "about.stage1": "Iyi ni verisiyo ya mbere. Inyandiko zirimo ni iz'abantu babayeho koko, zavuye mu nkomoko rusange kandi zitegereje gusuzumwa na fondasiyo. Nta buhamya bwite bw'umuryango bwatangajwe.",
+    "about.stage1": "Iyi ni verisiyo ya mbere. Inyandiko zirimo ni iz'abantu babayeho koko. Zavuye mu nkomoko rusange cyangwa mu buhamya umuryango wahisemo gutangaza, buri paji irabigaragaza, kandi zitegereje gusuzumwa na fondasiyo.",
     "about.stage2": "Kubera ko urubuga rudafite seriveri, ntirushobora kwakira inkuru. Imiryango yifuza gusangiza inkuru ishobora gutegura inyandiko y'agateganyo muri mushakisha yayo, hanyuma ikazandikira fondasiyo nyuma.",
 
     /* Methodology */
@@ -1089,8 +1097,8 @@
     "terms.lead": "Turagusaba gukoresha ubu bubiko n'icyubahiro nk'icyo wagaragaza ahantu ho kwibukira.",
     "terms.purposeTitle": "Intego",
     "terms.purpose1": "Never Forgotten Our Heroes ni ububiko bw'urwibutso bwa Byampiriye Foundation. Bugenewe kwibuka, uburezi n'ubushakashatsi.",
-    "terms.demoTitle": "Inyandiko zavuye mu nkomoko rusange",
-    "terms.demo1": "Abantu bagaragara kuri uru rubuga babayeho koko. Paji zabo ni incamake z'inkomoko rusange kandi zitegereje gusuzumwa na fondasiyo. Banza ugenzure inkomoko zavuzwe mbere yo kuzikoresha.",
+    "terms.demoTitle": "Aho inyandiko zavuye",
+    "terms.demo1": "Abantu bagaragara kuri uru rubuga babayeho koko. Paji zabo ni incamake z'inkomoko rusange cyangwa z'ubuhamya bw'umuryango, nk'uko buri paji ibigaragaza, kandi zitegereje gusuzumwa na fondasiyo. Banza ugenzure inkomoko zavuzwe mbere yo kuzikoresha.",
     "terms.accuracyTitle": "Ukuri kw'amakuru",
     "terms.accuracy1": "Dukora mu bwitonzi, ariko inyandiko zishobora kutuzura cyangwa kugira amakosa. Ubuhamya bw'umuryango, ubw'abiboneye n'ibirego bigaragazwa uko biri, si nk'ukuri kwemejwe. Nta kiri kuri uru rubuga ari icyemezo cy'urukiko.",
     "terms.respectTitle": "Gukoresha mu cyubahiro",
@@ -1417,7 +1425,7 @@
       '<div class="badge-row">' + statusBadge(p.status) + "</div>" +
       '<p class="intro"' + trLang(p.intro) + ">" + esc(tr(p.intro)) + "</p>" +
       '<div class="card-foot">' +
-        '<span class="badge badge-source">' + esc(t("card.publicSource")) + "</span>" +
+        '<span class="badge badge-source">' + esc(t(p.familyRecord ? "card.familySource" : "card.publicSource")) + "</span>" +
         '<span class="read-more" aria-hidden="true">' + esc(t("card.read")) + " →</span>" +
       "</div>" +
     "</article>";
@@ -1430,7 +1438,7 @@
       caption += ", " + esc(t("voice.inMemoryOf")) + ' <a href="' + memorialHref(p) + '">' + esc(p.name) + "</a>";
     }
     return '<figure class="voice">' +
-      '<blockquote lang="en"><p>“' + esc(m.text) + '”</p></blockquote>' +
+      '<blockquote lang="en"><p>“' + esc(m.text).split(/\n\s*\n/).join("</p><p>") + '”</p></blockquote>' +
       "<figcaption>" + caption + "</figcaption>" +
     "</figure>";
   }
@@ -1571,7 +1579,8 @@
       var ay = a.eventYear || Infinity, by = b.eventYear || Infinity;
       return ay === by ? byName(a, b) : ay - by;
     };
-    results.sort(function (a, b) {
+    /* "featured" keeps the order of the records in data.js. */
+    if (sort !== "featured") results.sort(function (a, b) {
       switch (sort) {
         case "name-desc": return byName(b, a);
         case "year-asc": return byYear(a, b);
@@ -1665,7 +1674,7 @@
 
     var timeline = (p.timeline || []).length
       ? '<ol class="mini-timeline">' + p.timeline.map(function (e) {
-          return '<li><span class="y">' + esc(e.year) + '</span><span class="t"' + trLang(e.text) + ">" + esc(tr(e.text)) + "</span></li>";
+          return '<li><span class="y">' + esc(tr(e.year)) + '</span><span class="t"' + trLang(e.text) + ">" + esc(tr(e.text)) + "</span></li>";
         }).join("") + "</ol>"
       : "";
 
@@ -1681,7 +1690,7 @@
           portraitHTML(p, "portrait-lg") +
           "<div>" +
             '<div class="badge-row">' + statusBadge(p.status) +
-              '<span class="badge badge-source">' + esc(t("card.publicSource")) + "</span></div>" +
+              '<span class="badge badge-source">' + esc(t(p.familyRecord ? "card.familySource" : "card.publicSource")) + "</span></div>" +
             "<h1>" + esc(p.name) + "</h1>" +
             '<p class="memorial-dates">' + esc(yearsText(p)) + "</p>" +
             '<p class="memorial-intro"' + trLang(p.intro) + ">" + esc(tr(p.intro)) + "</p>" +
@@ -1697,7 +1706,7 @@
       "</div></section>" +
 
       '<section class="section"><div class="container">' +
-        (!p.fictional ? '<div class="notice"><p>' + esc(t("m.publicSource")) + "</p></div>" : "") +
+        (!p.fictional ? '<div class="notice"><p>' + esc(t(p.familyRecord ? "m.familySource" : "m.publicSource")) + "</p></div>" : "") +
         dataLangNote() +
         '<div class="memorial-layout">' +
           '<nav class="toc" aria-label="' + esc(t("m.contents")) + '">' +
@@ -1710,7 +1719,7 @@
                 '<p class="d">' + esc(t("statusDesc." + p.status)) + "</p></div>" +
               '<div><p class="k">' + esc(t("m.reviewed")) + '</p><p class="v"><time datetime="' + esc(p.lastReviewed) + '">' +
                 esc(formatDate(p.lastReviewed)) + "</time></p></div>" +
-              '<div><p class="k">' + esc(t("m.recordType")) + '</p><p class="v">' + esc(t("card.publicSource")) + "</p></div>" +
+              '<div><p class="k">' + esc(t("m.recordType")) + '</p><p class="v">' + esc(t(p.familyRecord ? "card.familySource" : "card.publicSource")) + "</p></div>" +
             "</div>" +
             '<section class="m-section" id="who"><h2>' + esc(t("m.who")) + "</h2>" + paragraphs(p.whoTheyWere) + "</section>" +
             '<section class="m-section" id="story"><h2>' + esc(t("m.story")) + "</h2>" + paragraphs(p.story) + "</section>" +

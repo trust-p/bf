@@ -27,8 +27,8 @@ Double-click `index.html`. Everything works offline.
 
 ## Before real launch
 
-- **The people in `js/data.js` are real.** Records are summarised from cited public sources and must be reviewed by the foundation. Family submissions need written consent. Anything in `data.js` is public.
-- Never put unconsented memories, private testimony, or contact details in `data.js`.
+- **The people in `js/data.js` are real.** Records are summarised from cited public sources, or from family testimony (`familyRecord: true`), and must be reviewed by the foundation. Family submissions need written consent. Anything in `data.js` is public.
+- Never put unconsented memories or testimony, or contact details in `data.js`.
 - The official contact email (processtrust14@gmail.com) is shown in `contact.html` and `corrections.html`.
 - Have native speakers review the **Kinyarwanda** and **French** interface strings in `js/main.js`.
 - Check every timeline citation against the original document.
