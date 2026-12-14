@@ -8,6 +8,70 @@
  */
 window.NFR_DATA_I18N = {
   fr: {
+    "24 March 1957":
+      "24 mars 1957",
+    "The Bahutu Manifesto":
+      "Le Manifeste des Bahutu",
+    "Grégoire Kayibanda and eight other Hutu intellectuals published a text addressed to King Mutara III Rudahigwa and the Belgian authorities. It denounced the inequality suffered by the Hutu and asked for the country's resources to be shared. It described Rwanda's problems in ethnic terms, and its role in later events is still debated.":
+      "Grégoire Kayibanda et huit autres intellectuels hutu publient un texte adressé au roi Mutara III Rudahigwa et aux autorités belges. Il dénonce les inégalités subies par les Hutu et demande le partage des richesses du pays. Il décrit les problèmes du Rwanda en termes ethniques, et son rôle dans la suite des événements reste débattu.",
+    "25 July 1959":
+      "25 juillet 1959",
+    "Death of King Mutara III Rudahigwa":
+      "Mort du roi Mutara III Rudahigwa",
+    "King Mutara III Rudahigwa died unexpectedly. The cause of his death has been questioned ever since. His half-brother was announced as his successor on 28 July, as Kigeli V Ndahindurwa.":
+      "Le roi Mutara III Rudahigwa meurt subitement. La cause de sa mort n'a cessé depuis d'être mise en question. Son demi-frère est annoncé comme successeur le 28 juillet, sous le nom de Kigeli V Ndahindurwa.",
+    "November 1959":
+      "Novembre 1959",
+    "The 1959 violence and the start of the revolution":
+      "Les violences de 1959 et le début de la révolution",
+    "On 1 November, several Tutsi assaulted a Hutu sub-chief, Dominique Mbonyumutwa. Hutu groups then attacked Tutsi officials, and Tutsi groups responded with violence. Human Rights Watch reports that several hundred people were killed before the Belgian administration restored order and replaced about half of the Tutsi local authorities with Hutu. Many Tutsi fled the country in the years that followed.":
+      "Le 1er novembre, plusieurs Tutsi agressent un sous-chef hutu, Dominique Mbonyumutwa. Des groupes hutu attaquent alors des responsables tutsi, et des groupes tutsi répondent par la violence. Human Rights Watch rapporte que plusieurs centaines de personnes sont tuées avant que l'administration belge ne rétablisse l'ordre et ne remplace environ la moitié des autorités locales tutsi par des Hutu. De nombreux Tutsi fuient le pays dans les années suivantes.",
+    "26 October 1960":
+      "26 octobre 1960",
+    "Local elections and a provisional government":
+      "Élections locales et gouvernement provisoire",
+    "After local elections in 1960, won by the Parmehutu party, the Belgian administration set up a provisional government led by Grégoire Kayibanda. The royalist party UNAR contested the process before the United Nations. King Kigeli V had left the country that summer and was kept from returning.":
+      "Après les élections locales de 1960, remportées par le parti Parmehutu, l'administration belge met en place un gouvernement provisoire dirigé par Grégoire Kayibanda. Le parti royaliste UNAR conteste le processus devant les Nations unies. Le roi Kigeli V avait quitté le pays cet été-là et est empêché d'y revenir.",
+    "28 January 1961":
+      "28 janvier 1961",
+    "A republic is proclaimed at Gitarama":
+      "La république est proclamée à Gitarama",
+    "Local elected officials meeting at Gitarama declared the monarchy abolished and proclaimed a republic, before any national vote. Dominique Mbonyumutwa became provisional president and Grégoire Kayibanda prime minister.":
+      "Des élus locaux réunis à Gitarama déclarent la monarchie abolie et proclament la république, avant tout vote national. Dominique Mbonyumutwa devient président provisoire et Grégoire Kayibanda Premier ministre.",
+    "25 September – 26 October 1961":
+      "25 septembre – 26 octobre 1961",
+    "Referendum on the monarchy and a new president":
+      "Référendum sur la monarchie et nouveau président",
+    "In a referendum supervised by the United Nations, about 80 percent of voters chose to end the monarchy. On 26 October, the new parliament elected Grégoire Kayibanda president. He was president when Rwanda became independent in 1962.":
+      "Lors d'un référendum supervisé par les Nations unies, environ 80 % des votants choisissent de mettre fin à la monarchie. Le 26 octobre, le nouveau parlement élit Grégoire Kayibanda président. Il est président lorsque le Rwanda devient indépendant en 1962.",
+    "December 1963 – January 1964":
+      "Décembre 1963 – janvier 1964",
+    "Armed attack from Bugesera and mass killings of Tutsi":
+      "Attaque armée par le Bugesera et massacres de Tutsi",
+    "Armed Tutsi exiles attacked through Bugesera and were stopped before reaching Kigali. Tutsi civilians inside Rwanda were then killed in large numbers, especially in Gikongoro, and Tutsi political leaders were executed. Human Rights Watch reports that officials led reprisals and that ministers helped to organise the killings. Estimates of the number killed range from about 10,000 to more than 20,000.":
+      "Des exilés tutsi armés attaquent par le Bugesera et sont arrêtés avant d'atteindre Kigali. Des civils tutsi vivant au Rwanda sont ensuite tués en grand nombre, surtout à Gikongoro, et des dirigeants politiques tutsi sont exécutés. Human Rights Watch rapporte que des responsables ont dirigé les représailles et que des ministres ont aidé à organiser les tueries. Les estimations du nombre de morts vont d'environ 10 000 à plus de 20 000.",
+    "3 December 1965":
+      "3 décembre 1965",
+    "Re-election in a one-party state":
+      "Réélection dans un État à parti unique",
+    "Grégoire Kayibanda was re-elected as the only candidate. By then Parmehutu was the only party left. He was elected again in 1969, also without an opponent.":
+      "Grégoire Kayibanda est réélu comme seul candidat. Le Parmehutu est alors le seul parti restant. Il est de nouveau élu en 1969, là encore sans adversaire.",
+    "Mass killings of Hutu in Burundi":
+      "Massacres de Hutu au Burundi",
+    "In neighbouring Burundi, the Tutsi-dominated army killed Hutu on a massive scale, especially educated people. Human Rights Watch gives a figure of some 100,000 dead. The killings increased fear and tension in Rwanda.":
+      "Au Burundi voisin, l'armée dominée par les Tutsi tue des Hutu à très grande échelle, en particulier des personnes instruites. Human Rights Watch avance le chiffre d'environ 100 000 morts. Ces tueries accroissent la peur et les tensions au Rwanda.",
+    "5 July 1973":
+      "5 juillet 1973",
+    "Military coup":
+      "Coup d'État militaire",
+    "After months of intimidation and attacks against Tutsi in early 1973, General Juvénal Habyarimana overthrew President Kayibanda. Human Rights Watch reports that some fifty of the most prominent leaders of the first republic were later executed or died in prison.":
+      "Après des mois d'intimidations et d'attaques contre des Tutsi au début de 1973, le général Juvénal Habyarimana renverse le président Kayibanda. Human Rights Watch rapporte qu'une cinquantaine des principaux dirigeants de la première république ont ensuite été exécutés ou sont morts en prison.",
+    "December 1976":
+      "Décembre 1976",
+    "Death of Grégoire Kayibanda in detention":
+      "Mort de Grégoire Kayibanda en détention",
+    "Former president Grégoire Kayibanda died while held by the government that had overthrown him. Sources give 15 or 16 December. He was reportedly starved to death; the circumstances have not been officially established in the sources reviewed.":
+      "L'ancien président Grégoire Kayibanda meurt alors qu'il est détenu par le gouvernement qui l'a renversé. Les sources donnent le 15 ou le 16 décembre. Il serait mort privé de nourriture ; les circonstances ne sont pas officiellement établies dans les sources consultées.",
     "Singer":
       "Chanteur",
     "Rapper":
@@ -208,6 +272,70 @@ window.NFR_DATA_I18N = {
       "L'Assemblée générale des Nations unies a proclamé le 7 avril Journée internationale de réflexion sur le génocide au Rwanda (résolution 58/234). En 2018, elle a été renommée Journée internationale de réflexion sur le génocide des Tutsi au Rwanda en 1994 (décision 72/550)."
   },
   rw: {
+    "24 March 1957":
+      "24 Werurwe 1957",
+    "The Bahutu Manifesto":
+      "Manifesite y'Abahutu",
+    "Grégoire Kayibanda and eight other Hutu intellectuals published a text addressed to King Mutara III Rudahigwa and the Belgian authorities. It denounced the inequality suffered by the Hutu and asked for the country's resources to be shared. It described Rwanda's problems in ethnic terms, and its role in later events is still debated.":
+      "Geregori Kayibanda n'abandi bahutu umunani bize basohoye inyandiko igenewe Umwami Mutara III Rudahigwa n'abategetsi b'Ababiligi. Yamaganaga ubusumbane bwakorerwaga Abahutu, igasaba ko ibyiza by'igihugu bisaranganywa. Yasobanuraga ibibazo by'u Rwanda ishingiye ku moko, kandi uruhare rwayo mu byakurikiyeho ruracyagibwaho impaka.",
+    "25 July 1959":
+      "25 Nyakanga 1959",
+    "Death of King Mutara III Rudahigwa":
+      "Itanga ry'Umwami Mutara III Rudahigwa",
+    "King Mutara III Rudahigwa died unexpectedly. The cause of his death has been questioned ever since. His half-brother was announced as his successor on 28 July, as Kigeli V Ndahindurwa.":
+      "Umwami Mutara III Rudahigwa yatanze bitunguranye. Icyateye urupfu rwe cyakomeje kwibazwaho. Ku ya 28 Nyakanga hatangajwe ko asimbuwe na murumuna we basangiye se, wimye ku izina rya Kigeli V Ndahindurwa.",
+    "November 1959":
+      "Ugushyingo 1959",
+    "The 1959 violence and the start of the revolution":
+      "Imvururu zo mu 1959 n'itangira rya Revolusiyo",
+    "On 1 November, several Tutsi assaulted a Hutu sub-chief, Dominique Mbonyumutwa. Hutu groups then attacked Tutsi officials, and Tutsi groups responded with violence. Human Rights Watch reports that several hundred people were killed before the Belgian administration restored order and replaced about half of the Tutsi local authorities with Hutu. Many Tutsi fled the country in the years that followed.":
+      "Ku ya 1 Ugushyingo, Abatutsi benshi bakubise sushefu w'Umuhutu, Dominiko Mbonyumutwa. Amatsinda y'Abahutu yahise atera abategetsi b'Abatutsi, n'amatsinda y'Abatutsi asubizanya urugomo. Human Rights Watch ivuga ko abantu babarirwa mu magana bishwe mbere y'uko ubutegetsi bw'Ababiligi bugarura ituze, bugasimbuza Abahutu hafi kimwe cya kabiri cy'abategetsi b'Abatutsi bo mu nzego z'ibanze. Abatutsi benshi bahunze igihugu mu myaka yakurikiyeho.",
+    "26 October 1960":
+      "26 Ukwakira 1960",
+    "Local elections and a provisional government":
+      "Amatora y'inzego z'ibanze na guverinoma y'agateganyo",
+    "After local elections in 1960, won by the Parmehutu party, the Belgian administration set up a provisional government led by Grégoire Kayibanda. The royalist party UNAR contested the process before the United Nations. King Kigeli V had left the country that summer and was kept from returning.":
+      "Nyuma y'amatora y'inzego z'ibanze yo mu 1960 yatsinzwe n'ishyaka Parmehutu, ubutegetsi bw'Ababiligi bwashyizeho guverinoma y'agateganyo iyobowe na Geregori Kayibanda. Ishyaka UNAR ryari rishyigikiye umwami ryaregeye Umuryango w'Abibumbye. Umwami Kigeli V yari yaravuye mu gihugu muri iyo mpeshyi, abuzwa kugaruka.",
+    "28 January 1961":
+      "28 Mutarama 1961",
+    "A republic is proclaimed at Gitarama":
+      "Repubulika itangarizwa i Gitarama",
+    "Local elected officials meeting at Gitarama declared the monarchy abolished and proclaimed a republic, before any national vote. Dominique Mbonyumutwa became provisional president and Grégoire Kayibanda prime minister.":
+      "Abatowe mu nzego z'ibanze bateraniye i Gitarama batangaje ko ubwami buvuyeho, hashyirwaho Repubulika, mbere y'uko habaho itora ry'igihugu cyose. Dominiko Mbonyumutwa yabaye Perezida w'agateganyo, Geregori Kayibanda aba Minisitiri w'intebe.",
+    "25 September – 26 October 1961":
+      "25 Nzeri – 26 Ukwakira 1961",
+    "Referendum on the monarchy and a new president":
+      "Kamarampaka ku bwami na Perezida mushya",
+    "In a referendum supervised by the United Nations, about 80 percent of voters chose to end the monarchy. On 26 October, the new parliament elected Grégoire Kayibanda president. He was president when Rwanda became independent in 1962.":
+      "Muri Kamarampaka yagenzuwe n'Umuryango w'Abibumbye, abagera kuri 80 ku ijana by'abatoye bahisemo ko ubwami buvaho. Ku ya 26 Ukwakira, inteko ishinga amategeko nshya yatoye Geregori Kayibanda kuba Perezida. Ni we wari Perezida igihe u Rwanda rwabonaga ubwigenge mu 1962.",
+    "December 1963 – January 1964":
+      "Ukuboza 1963 – Mutarama 1964",
+    "Armed attack from Bugesera and mass killings of Tutsi":
+      "Igitero cyo mu Bugesera n'iyicwa ry'Abatutsi benshi",
+    "Armed Tutsi exiles attacked through Bugesera and were stopped before reaching Kigali. Tutsi civilians inside Rwanda were then killed in large numbers, especially in Gikongoro, and Tutsi political leaders were executed. Human Rights Watch reports that officials led reprisals and that ministers helped to organise the killings. Estimates of the number killed range from about 10,000 to more than 20,000.":
+      "Impunzi z'Abatutsi zitwaje intwaro zateye zinyuze mu Bugesera, zihagarikwa zitaragera i Kigali. Nyuma y'aho, abasivili b'Abatutsi bari mu Rwanda bishwe ari benshi, cyane cyane muri Gikongoro, kandi abanyapolitiki b'Abatutsi baricwa. Human Rights Watch ivuga ko abategetsi bayoboye ibikorwa byo kwihorera kandi ko ba minisitiri bafashije gutegura ubwo bwicanyi. Umubare w'abishwe ugereranywa hagati y'abagera ku 10.000 n'abarenga 20.000.",
+    "3 December 1965":
+      "3 Ukuboza 1965",
+    "Re-election in a one-party state":
+      "Yongera gutorwa mu gihugu cy'ishyaka rimwe",
+    "Grégoire Kayibanda was re-elected as the only candidate. By then Parmehutu was the only party left. He was elected again in 1969, also without an opponent.":
+      "Geregori Kayibanda yongeye gutorwa ari we mukandida wenyine. Icyo gihe Parmehutu ni ryo shyaka ryonyine ryari risigaye. Yongeye gutorwa mu 1969, na bwo nta wundi bahanganye.",
+    "Mass killings of Hutu in Burundi":
+      "Iyicwa ry'Abahutu benshi mu Burundi",
+    "In neighbouring Burundi, the Tutsi-dominated army killed Hutu on a massive scale, especially educated people. Human Rights Watch gives a figure of some 100,000 dead. The killings increased fear and tension in Rwanda.":
+      "Mu Burundi, igihugu cy'igituranyi, ingabo zari ziganjemo Abatutsi zishe Abahutu benshi cyane, cyane cyane abize. Human Rights Watch ivuga ko hapfuye abagera ku 100.000. Ubwo bwicanyi bwongereye ubwoba n'umwuka mubi mu Rwanda.",
+    "5 July 1973":
+      "5 Nyakanga 1973",
+    "Military coup":
+      "Kudeta ya gisirikare",
+    "After months of intimidation and attacks against Tutsi in early 1973, General Juvénal Habyarimana overthrew President Kayibanda. Human Rights Watch reports that some fifty of the most prominent leaders of the first republic were later executed or died in prison.":
+      "Nyuma y'amezi Abatutsi baterwa ubwoba kandi bagabwaho ibitero mu ntangiriro za 1973, Jenerali Yuvenali Habyarimana yahiritse Perezida Kayibanda. Human Rights Watch ivuga ko abagera kuri mirongo itanu mu bayobozi bakomeye ba Repubulika ya mbere bishwe nyuma cyangwa bagapfira muri gereza.",
+    "December 1976":
+      "Ukuboza 1976",
+    "Death of Grégoire Kayibanda in detention":
+      "Urupfu rwa Geregori Kayibanda afunzwe",
+    "Former president Grégoire Kayibanda died while held by the government that had overthrown him. Sources give 15 or 16 December. He was reportedly starved to death; the circumstances have not been officially established in the sources reviewed.":
+      "Geregori Kayibanda wahoze ari Perezida yapfuye afunzwe n'ubutegetsi bwamuhiritse. Inkomoko zimwe zivuga ku ya 15, izindi ku ya 16 Ukuboza. Bivugwa ko yicishijwe inzara; uko byagenze ntibyemejwe ku mugaragaro mu nkomoko zasuzumwe.",
     "Singer":
       "Umuhanzi",
     "Rapper":

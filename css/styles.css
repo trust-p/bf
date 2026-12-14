@@ -1130,7 +1130,8 @@ label, .label-text { font-weight: 600; }
 .footer-social { margin-top: 24px; }
 .site-footer .social-list { display: flex; flex-wrap: wrap; gap: 10px; }
 .site-footer .social-list li { margin: 0; }
-.social-list a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--gold-line); transition: background .2s ease, color .2s ease; }
+.social-list a, .social-soon { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--gold-line); transition: background .2s ease, color .2s ease; }
+.social-soon { opacity: .5; cursor: default; }
 .social-list svg { width: 19px; height: 19px; fill: currentColor; }
 .site-footer .social-list a:hover, .site-footer .social-list a:focus-visible { background: var(--gold); color: var(--on-gold); }
 /* Header may be wider than the page text so the full menu fits */

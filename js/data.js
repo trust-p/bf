@@ -353,6 +353,74 @@ window.NFR_DATA = {
    */
   timeline: [
     {
+      date: "1957-03-24",
+      label: "24 March 1957",
+      title: "The Bahutu Manifesto",
+      text: "Grégoire Kayibanda and eight other Hutu intellectuals published a text addressed to King Mutara III Rudahigwa and the Belgian authorities. It denounced the inequality suffered by the Hutu and asked for the country's resources to be shared. It described Rwanda's problems in ethnic terms, and its role in later events is still debated.",
+      disputed: true,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Wikipedia, “Grégoire Kayibanda”", url: "https://en.wikipedia.org/wiki/Gr%C3%A9goire_Kayibanda" }
+      ]
+    },
+    {
+      date: "1959-07-25",
+      label: "25 July 1959",
+      title: "Death of King Mutara III Rudahigwa",
+      text: "King Mutara III Rudahigwa died unexpectedly. The cause of his death has been questioned ever since. His half-brother was announced as his successor on 28 July, as Kigeli V Ndahindurwa.",
+      disputed: true,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Human Rights Watch, “Leave None to Tell the Story” (1999), History chapter", url: "https://www.hrw.org/reports/1999/rwanda/Geno1-3-09.htm" },
+        { title: "Wikipedia, “Kigeli V of Rwanda”", url: "https://en.wikipedia.org/wiki/Kigeri_V_of_Rwanda" }
+      ]
+    },
+    {
+      date: "1959-11-01",
+      label: "November 1959",
+      title: "The 1959 violence and the start of the revolution",
+      text: "On 1 November, several Tutsi assaulted a Hutu sub-chief, Dominique Mbonyumutwa. Hutu groups then attacked Tutsi officials, and Tutsi groups responded with violence. Human Rights Watch reports that several hundred people were killed before the Belgian administration restored order and replaced about half of the Tutsi local authorities with Hutu. Many Tutsi fled the country in the years that followed.",
+      disputed: false,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Human Rights Watch, “Leave None to Tell the Story” (1999), History chapter", url: "https://www.hrw.org/reports/1999/rwanda/Geno1-3-09.htm" }
+      ]
+    },
+    {
+      date: "1960-10-26",
+      label: "26 October 1960",
+      title: "Local elections and a provisional government",
+      text: "After local elections in 1960, won by the Parmehutu party, the Belgian administration set up a provisional government led by Grégoire Kayibanda. The royalist party UNAR contested the process before the United Nations. King Kigeli V had left the country that summer and was kept from returning.",
+      disputed: false,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Wikipedia, “Coup of Gitarama”", url: "https://en.wikipedia.org/wiki/Coup_of_Gitarama" }
+      ]
+    },
+    {
+      date: "1961-01-28",
+      label: "28 January 1961",
+      title: "A republic is proclaimed at Gitarama",
+      text: "Local elected officials meeting at Gitarama declared the monarchy abolished and proclaimed a republic, before any national vote. Dominique Mbonyumutwa became provisional president and Grégoire Kayibanda prime minister.",
+      disputed: false,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Wikipedia, “Coup of Gitarama”", url: "https://en.wikipedia.org/wiki/Coup_of_Gitarama" }
+      ]
+    },
+    {
+      date: "1961-09-25",
+      label: "25 September – 26 October 1961",
+      title: "Referendum on the monarchy and a new president",
+      text: "In a referendum supervised by the United Nations, about 80 percent of voters chose to end the monarchy. On 26 October, the new parliament elected Grégoire Kayibanda president. He was president when Rwanda became independent in 1962.",
+      disputed: false,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Human Rights Watch, “Leave None to Tell the Story” (1999), History chapter", url: "https://www.hrw.org/reports/1999/rwanda/Geno1-3-09.htm" },
+        { title: "Wikipedia, “Grégoire Kayibanda”", url: "https://en.wikipedia.org/wiki/Gr%C3%A9goire_Kayibanda" }
+      ]
+    },
+    {
       date: "1962-07-01",
       label: "1 July 1962",
       title: "Independence",
@@ -360,6 +428,63 @@ window.NFR_DATA = {
       disputed: false,
       sources: [
         { title: "Encyclopaedia Britannica, “Rwanda” (History)", url: "https://www.britannica.com/place/Rwanda" }
+      ]
+    },
+    {
+      date: "1963-12-21",
+      label: "December 1963 – January 1964",
+      title: "Armed attack from Bugesera and mass killings of Tutsi",
+      text: "Armed Tutsi exiles attacked through Bugesera and were stopped before reaching Kigali. Tutsi civilians inside Rwanda were then killed in large numbers, especially in Gikongoro, and Tutsi political leaders were executed. Human Rights Watch reports that officials led reprisals and that ministers helped to organise the killings. Estimates of the number killed range from about 10,000 to more than 20,000.",
+      disputed: true,
+      sources: [
+        { title: "Human Rights Watch, “Leave None to Tell the Story” (1999), History chapter", url: "https://www.hrw.org/reports/1999/rwanda/Geno1-3-09.htm" },
+        { title: "Human Rights Watch, “Beyond the Rhetoric: Continuing Human Rights Abuses in Rwanda” (1993)", url: "https://www.refworld.org/reference/countryrep/hrw/1993/21927" },
+        { title: "Kwibuka, “23 December 1963”", url: "https://kwibuka.rw/timeline/december-1963/" },
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" }
+      ]
+    },
+    {
+      date: "1965-12-03",
+      label: "3 December 1965",
+      title: "Re-election in a one-party state",
+      text: "Grégoire Kayibanda was re-elected as the only candidate. By then Parmehutu was the only party left. He was elected again in 1969, also without an opponent.",
+      disputed: false,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Wikipedia, “Grégoire Kayibanda”", url: "https://en.wikipedia.org/wiki/Gr%C3%A9goire_Kayibanda" }
+      ]
+    },
+    {
+      date: "1972-04-29",
+      label: "1972",
+      title: "Mass killings of Hutu in Burundi",
+      text: "In neighbouring Burundi, the Tutsi-dominated army killed Hutu on a massive scale, especially educated people. Human Rights Watch gives a figure of some 100,000 dead. The killings increased fear and tension in Rwanda.",
+      disputed: false,
+      sources: [
+        { title: "Human Rights Watch, “Leave None to Tell the Story” (1999), chapter on events before April 1994", url: "https://www.hrw.org/reports/1999/rwanda/Geno1-3-11.htm" },
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" }
+      ]
+    },
+    {
+      date: "1973-07-05",
+      label: "5 July 1973",
+      title: "Military coup",
+      text: "After months of intimidation and attacks against Tutsi in early 1973, General Juvénal Habyarimana overthrew President Kayibanda. Human Rights Watch reports that some fifty of the most prominent leaders of the first republic were later executed or died in prison.",
+      disputed: false,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Human Rights Watch, “Leave None to Tell the Story” (1999), History chapter", url: "https://www.hrw.org/reports/1999/rwanda/Geno1-3-09.htm" }
+      ]
+    },
+    {
+      date: "1976-12-15",
+      label: "December 1976",
+      title: "Death of Grégoire Kayibanda in detention",
+      text: "Former president Grégoire Kayibanda died while held by the government that had overthrown him. Sources give 15 or 16 December. He was reportedly starved to death; the circumstances have not been officially established in the sources reviewed.",
+      disputed: true,
+      sources: [
+        { title: "V. Maniragena and A. Nzeyimana, “Amateka y'u Rwanda: Perezida Gregoire Kayibanda” (biographical article, in Kinyarwanda)" },
+        { title: "Wikipedia, “Grégoire Kayibanda”", url: "https://en.wikipedia.org/wiki/Gr%C3%A9goire_Kayibanda" }
       ]
     },
     {
@@ -459,7 +584,7 @@ window.NFR_DATA = {
   ],
 
   /* Official social media of the Byampiriye Foundation only.
-     Paste the full https:// link between the quotes. Empty ones stay hidden. */
+     Paste the full https:// link between the quotes. Empty ones show a faded icon that cannot be clicked. */
   social: {
     facebook: "",
     instagram: "",
@@ -468,7 +593,9 @@ window.NFR_DATA = {
     tiktok: "https://www.tiktok.com/@byampiriyefoundation",
     whatsapp: "",
     linkedin: "",
-    telegram: ""
+    telegram: "",
+    snapchat: "",
+    threads: ""
   },
 
   /* Leadership Committee of the Byampiriye Foundation.
